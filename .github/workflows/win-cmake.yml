@@ -37,8 +37,20 @@ jobs:
             & $vswhere -latest -products * -find "VC\Tools\MSVC\**\bin\Hostx64\x64\ml64.exe"
           }
 
-      - name: Configure (Visual Studio 2022, x64)
-        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+      - name: Configure (MSVC, x64)
+        shell: pwsh
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          if (-not (Test-Path $vswhere)) { throw "vswhere.exe not found" }
+          $major = (& $vswhere -latest -products * -property installationVersion) -split '\.' | Select-Object -First 1
+          $generator = switch ($major) {
+            '17' { 'Visual Studio 17 2022' }
+            '18' { 'Visual Studio 18 2026' }
+            default { throw "Unsupported Visual Studio major version: $major" }
+          }
+          Write-Host "Using CMake generator: $generator"
+          cmake -S . -B build -G $generator -A x64
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
       - name: Verify MSVC toolchain (no MinGW)
         shell: pwsh
