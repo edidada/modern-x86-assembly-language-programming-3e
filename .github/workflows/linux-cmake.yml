@@ -1,0 +1,63 @@
+name: Linux CMake build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: Ubuntu / GCC / NASM
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Install toolchain
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends nasm libpng-dev
+          cmake --version | head -n 1
+          nasm -v
+          g++ --version | head -n 1
+
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build --parallel "$(nproc)"
+
+      - name: Detect AVX-512 support
+        id: cpu
+        run: |
+          grep -m1 'model name' /proc/cpuinfo || true
+          if grep -qw avx512f /proc/cpuinfo; then
+            echo "avx512=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "avx512=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Run all tests (AVX-512 capable CPU)
+        if: steps.cpu.outputs.avx512 == 'true'
+        run: ctest --test-dir build --output-on-failure --parallel "$(nproc)"
+
+      - name: Run tests (CPU without AVX-512)
+        if: steps.cpu.outputs.avx512 != 'true'
+        run: ctest --test-dir build --output-on-failure --parallel "$(nproc)" -LE avx512
+
+      - name: Upload CTest log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ctest-log
+          path: build/Testing/Temporary/
+          if-no-files-found: ignore
