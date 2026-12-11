@@ -55,14 +55,17 @@ jobs:
       - name: Verify MSVC toolchain (no MinGW)
         shell: pwsh
         run: |
-          $cxx = (Select-String -Path build\CMakeCache.txt -Pattern '^CMAKE_CXX_COMPILER:').Line
+          $generator = (Select-String -Path build\CMakeCache.txt -Pattern '^CMAKE_GENERATOR:').Line
           $asm = (Select-String -Path build\CMakeCache.txt -Pattern '^CMAKE_ASM_MASM_COMPILER:').Line
-          $cxx
-          $asm
-          if (-not $cxx) { throw "CMAKE_CXX_COMPILER not found in CMakeCache.txt" }
-          if (-not $asm) { throw "CMAKE_ASM_MASM_COMPILER not found in CMakeCache.txt" }
-          if ($cxx -match 'g\+\+|mingw|clang') { throw "Unexpected C++ compiler (MinGW/clang): $cxx" }
-          if ($asm -notmatch 'ml64') { throw "MASM assembler ml64.exe was not selected: $asm" }
+          $cxx = (Select-String -Path build\CMakeCache.txt -Pattern '^CMAKE_CXX_COMPILER:').Line
+
+          Write-Host $generator
+          Write-Host $asm
+          if ($cxx) { Write-Host $cxx }
+
+          if ($generator -notmatch 'Visual Studio') { throw "Unexpected CMake generator: $generator" }
+          if ($asm -notmatch 'ml64\.exe') { throw "MASM assembler ml64.exe was not selected: $asm" }
+          if ("$generator $asm $cxx" -match 'g\+\+|mingw|clang') { throw "MinGW/clang must not be used" }
 
       - name: Build
         run: cmake --build build --config Release --parallel
