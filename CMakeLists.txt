@@ -129,6 +129,11 @@ foreach(example_project_file ${example_project_files})
 
     add_executable(${example_name} ${example_cpp_files} ${example_asm_files})
 
+    # Visual Studio: start debugging with the example directory as the working
+    # directory so relative paths such as "../../Data/TestImageA.png" work
+    set_target_properties(${example_name} PROPERTIES
+        VS_DEBUGGER_WORKING_DIRECTORY ${example_src_dir})
+
     target_include_directories(${example_name} PRIVATE
         ${example_src_dir}
         ${X86ASM_INCLUDE_DIR})
