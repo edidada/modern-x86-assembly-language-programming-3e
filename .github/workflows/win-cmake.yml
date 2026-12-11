@@ -1,0 +1,81 @@
+name: Windows CMake build and test
+
+# Windows build uses the Microsoft toolchain only:
+#   C++  -> MSVC (cl.exe)
+#   ASM  -> MASM (ml64.exe), assembling the .asm sources
+# MinGW / GCC is deliberately not used.
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-and-test:
+    name: Windows / MSVC / MASM
+    runs-on: windows-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Show toolchain
+        shell: pwsh
+        run: |
+          cmake --version | Select-Object -First 1
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          if (Test-Path $vswhere) {
+            & $vswhere -latest -products * -property installationVersion
+            & $vswhere -latest -products * -find "VC\Tools\MSVC\**\bin\Hostx64\x64\ml64.exe"
+          }
+
+      - name: Configure (Visual Studio 2022, x64)
+        run: cmake -S . -B build -G "Visual Studio 17 2022" -A x64
+
+      - name: Verify MSVC toolchain (no MinGW)
+        shell: pwsh
+        run: |
+          $cxx = (Select-String -Path build\CMakeCache.txt -Pattern '^CMAKE_CXX_COMPILER:').Line
+          $asm = (Select-String -Path build\CMakeCache.txt -Pattern '^CMAKE_ASM_MASM_COMPILER:').Line
+          $cxx
+          $asm
+          if (-not $cxx) { throw "CMAKE_CXX_COMPILER not found in CMakeCache.txt" }
+          if (-not $asm) { throw "CMAKE_ASM_MASM_COMPILER not found in CMakeCache.txt" }
+          if ($cxx -match 'g\+\+|mingw|clang') { throw "Unexpected C++ compiler (MinGW/clang): $cxx" }
+          if ($asm -notmatch 'ml64') { throw "MASM assembler ml64.exe was not selected: $asm" }
+
+      - name: Build
+        run: cmake --build build --config Release --parallel
+
+      - name: Detect AVX-512 support
+        id: cpu
+        shell: pwsh
+        run: |
+          (Get-CimInstance Win32_Processor | Select-Object -First 1).Name
+          $avx512 = $false
+          try { $avx512 = [System.Runtime.Intrinsics.X86.Avx512F]::IsSupported } catch { $avx512 = $false }
+          "avx512=$($avx512.ToString().ToLower())" >> $env:GITHUB_OUTPUT
+
+      - name: Run all tests (AVX-512 capable CPU)
+        if: steps.cpu.outputs.avx512 == 'true'
+        run: ctest --test-dir build -C Release --output-on-failure --parallel $env:NUMBER_OF_PROCESSORS
+
+      - name: Run tests (CPU without AVX-512)
+        if: steps.cpu.outputs.avx512 != 'true'
+        run: ctest --test-dir build -C Release --output-on-failure --parallel $env:NUMBER_OF_PROCESSORS -LE avx512
+
+      - name: Upload CTest log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ctest-log-windows
+          path: build/Testing/Temporary/
+          if-no-files-found: ignore
