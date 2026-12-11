@@ -66,6 +66,10 @@ foreach(example_makefile ${example_makefiles})
     file(GLOB example_cpp_files ${example_src_dir}/*.cpp)
     file(GLOB example_asm_files ${example_src_dir}/*.s)
 
+    # CMake only maps .asm/.nasm to ASM_NASM automatically, so tell it
+    # explicitly that these .s files are NASM sources.
+    set_source_files_properties(${example_asm_files} PROPERTIES LANGUAGE ASM_NASM)
+
     add_executable(${example_name} ${example_cpp_files} ${example_asm_files})
 
     target_include_directories(${example_name} PRIVATE
