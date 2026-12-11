@@ -92,6 +92,9 @@ foreach(example_project_file ${example_project_files})
         # Machine-code options from the Release|x64 configuration of the
         # example's Visual Studio project, e.g. AdvancedVectorExtensions2
         file(READ "${example_project_path}" vcxproj_text)
+        # XML values contain semicolons (preprocessor definitions); protect them
+        # so that each <ItemDefinitionGroup> block stays in one list element
+        string(REPLACE ";" "@@SEMI@@" vcxproj_text "${vcxproj_text}")
         set(vcx_isa "")
         string(REPLACE "<ItemDefinitionGroup" ";" vcxproj_groups "${vcxproj_text}")
         foreach(vcxproj_group ${vcxproj_groups})
