@@ -302,6 +302,13 @@ foreach(example_project_file ${example_project_files})
 
             target_link_libraries(${gas_target} PRIVATE Threads::Threads)
 
+            # The GAS target compiles the same C++ sources as the NASM target,
+            # so ModX86AsmLog.h takes the log file name from this definition
+            # instead of the name passed in by main(); without it both builds
+            # would write ChNN_MM.log and overwrite each other.
+            target_compile_definitions(${gas_target} PRIVATE
+                MODX86ASM_LOG_TAG="${gas_target}")
+
             if(X86ASM_LOG_WITH_SPDLOG)
                 target_link_libraries(${gas_target} PRIVATE spdlog::spdlog)
             endif()

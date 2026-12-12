@@ -98,7 +98,7 @@ static void MathI32(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch10_01");
     std::cout << "----- Results for Ch10_01 -----\n";
 
     MathI16();

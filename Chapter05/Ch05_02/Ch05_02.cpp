@@ -9,7 +9,7 @@
 
 int main()
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch05_02");
     constexpr float r_vals[] { 1.0f, 2.0f, 3.0f, 4.0f, 5.0f };
     constexpr float h_vals[] { 1.0f, 3.5f, 4.0f, 6.5f, 8.0f };
     constexpr size_t n = sizeof(r_vals) / sizeof(float);

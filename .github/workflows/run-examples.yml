@@ -115,6 +115,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p "$MODX86ASM_LOG_DIR"
+          rm -f "$MODX86ASM_LOG_DIR"/*.log
           opts=(--test-dir build -C Release --output-on-failure --parallel "$(nproc)")
           if [ "$AVX512" != "true" ]; then
             opts+=(-LE avx512)
@@ -129,6 +130,8 @@ jobs:
           MODX86ASM_LOG_DIR: ${{ github.workspace }}/Results/${{ matrix.label }}
         run: |
           New-Item -ItemType Directory -Force -Path $env:MODX86ASM_LOG_DIR | Out-Null
+          Get-ChildItem -Path $env:MODX86ASM_LOG_DIR -Filter *.log -ErrorAction SilentlyContinue |
+            Remove-Item -Force
           $ctestArgs = @("--test-dir", "build", "-C", "Release",
                          "--output-on-failure", "--parallel", $env:NUMBER_OF_PROCESSORS)
           if ($env:AVX512 -ne "true") { $ctestArgs += @("-LE", "avx512") }
@@ -179,6 +182,14 @@ jobs:
           name: results-${{ matrix.label }}
           path: Results
           if-no-files-found: warn
+
+      - name: Upload ctest output on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ctest-output-${{ matrix.label }}
+          path: build/Testing/Temporary/
+          if-no-files-found: ignore
 
   publish:
     name: Commit logs

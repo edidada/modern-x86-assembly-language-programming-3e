@@ -42,7 +42,7 @@ static void ConvertU8ToF32()
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch10_05");
     try
     {
         BuildLUT_U8ToF32();

@@ -26,7 +26,7 @@ const char* s_FlagNames[CpuidFlags::NUM_FLAGS]
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch16_02");
     char vendor[13];
     char brand[49];
     constexpr size_t vendor_len = sizeof(vendor);

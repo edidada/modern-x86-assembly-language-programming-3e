@@ -41,7 +41,7 @@ static void BitwiseLogical(void)
 
 int main()
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch08_03");
     std::cout << "----- Results for Ch08_03 -----\n";
 
     BitwiseLogical();

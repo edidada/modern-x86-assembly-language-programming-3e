@@ -16,7 +16,7 @@ constexpr size_t c_NumRC = sizeof(c_RcVals) / sizeof(RC);
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch05_06");
     constexpr char nl = '\n';
     Uval src1, src2, src3, src4, src5, src6, src7;
 

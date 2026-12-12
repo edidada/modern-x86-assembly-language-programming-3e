@@ -45,7 +45,7 @@ static void FillArray(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch04_06");
     std::cout << "----- Results for Ch04_06 -----\n";
 
     CopyArray();

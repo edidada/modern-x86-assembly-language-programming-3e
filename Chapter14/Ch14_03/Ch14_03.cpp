@@ -8,7 +8,7 @@
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch14_03");
     // Allocate and initialize test arrays
     constexpr size_t n = c_NumPoints;
 

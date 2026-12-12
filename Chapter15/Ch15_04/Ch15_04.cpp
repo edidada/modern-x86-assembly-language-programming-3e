@@ -54,7 +54,7 @@ static void Convolve1D_Ks5_F64(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch15_04");
     try
     {
         Convolve1D_Ks5_F64();

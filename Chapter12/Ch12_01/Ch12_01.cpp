@@ -105,7 +105,7 @@ static void Mat4x4InvF32(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch12_01");
     try
     {
         Mat4x4InvF32();

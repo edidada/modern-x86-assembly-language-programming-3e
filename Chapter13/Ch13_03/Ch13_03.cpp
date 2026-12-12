@@ -42,7 +42,7 @@ static void ComparePixels(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch13_03");
     try
     {
         ComparePixels();

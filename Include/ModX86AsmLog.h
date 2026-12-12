@@ -11,7 +11,7 @@
 //
 //     int main()
 //     {
-//         ModX86AsmLog log;
+//         ModX86AsmLog log("Ch02_01");
 //         ...
 //
 // Console output is unchanged (the original stream buffers stay in place).
@@ -19,10 +19,10 @@
 // Where the log goes:
 //   - $MODX86ASM_LOG_DIR (or %MODX86ASM_LOG_DIR%) when set, else
 //   - ./Logs relative to the current working directory.
-// File name: <executable name>.log, so the NASM build writes Ch02_01.log and
-// the GNU as build of the same sources writes Ch02_01_gas.log.  The file is
-// truncated on every run, so repeated runs replace the previous log.
-// Pass an explicit name (ModX86AsmLog log("Ch02_01")) to override it.
+// File name: <example>.log, truncated on every run, so repeated runs replace
+// the previous log instead of appending to it.
+// Builds that reuse the same sources under a different target name (the GNU as
+// variants) get their name from -DMODX86ASM_LOG_TAG="Ch02_01_gas".
 //
 // Backend: spdlog is used when the build provides it (CMake option
 // X86ASM_LOG_WITH_SPDLOG).  The Visual Studio projects and the Linux
@@ -46,15 +46,6 @@
 #include <streambuf>
 #include <string>
 #include <string_view>
-
-#if defined(_WIN32)
-#include <cstdlib>          // _pgmptr
-#elif defined(__APPLE__)
-#include <climits>          // PATH_MAX
-#include <mach-o/dyld.h>    // _NSGetExecutablePath
-#else
-#include <unistd.h>         // readlink
-#endif
 
 #if defined(__has_include)
 #  if __has_include(<spdlog/spdlog.h>)
@@ -109,40 +100,6 @@ inline std::string platform_tag()
 #else
     return "unknown";
 #endif
-}
-
-// Name of the running program without directory or extension, e.g. Ch02_01
-// or Ch02_01_gas.  The GAS variants reuse the same C++ sources as the NASM
-// ones, so the executable name - not a hard-coded string in main() - decides
-// which log file is written and the two builds no longer overwrite each other.
-inline std::string executable_stem()
-{
-    std::string path;
-#if defined(_WIN32)
-    path = _pgmptr != nullptr ? _pgmptr : "";
-#elif defined(__APPLE__)
-    char buffer[PATH_MAX];
-    uint32_t size = sizeof buffer;
-    if (_NSGetExecutablePath(buffer, &size) == 0)
-        path = buffer;
-#else
-    char buffer[4096];
-    const ssize_t length = readlink("/proc/self/exe", buffer, sizeof buffer - 1);
-    if (length > 0)
-    {
-        buffer[length] = '\0';
-        path = buffer;
-    }
-#endif
-
-    if (path.empty())
-        return "program";
-
-    std::string name = std::filesystem::path(path).filename().string();
-    const auto dot = name.find_last_of('.');
-    if (dot != std::string::npos)
-        name.erase(dot);
-    return name;
 }
 
 // A sink accepts the raw text that the example wrote to the console.
@@ -280,12 +237,16 @@ private:
 class ModX86AsmLog
 {
 public:
-    explicit ModX86AsmLog(std::string example = {}, const std::string& directory = {})
+    explicit ModX86AsmLog(const std::string& example, const std::string& directory = {})
         : started_(std::chrono::steady_clock::now())
     {
-        if (example.empty())
-            example = executable_stem();
         example_ = example;
+
+#ifdef MODX86ASM_LOG_TAG
+        // The GNU as target compiles the same sources as the NASM target, so
+        // CMake injects the executable name here to keep the two logs apart.
+        example_ = MODX86ASM_LOG_TAG;
+#endif
 
         path_ = resolve_path(example_, directory);
 

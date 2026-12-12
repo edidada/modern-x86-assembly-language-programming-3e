@@ -70,7 +70,7 @@ static void CalcImageStats(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch13_04");
     try
     {
         CalcImageStats();

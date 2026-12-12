@@ -23,7 +23,7 @@ static void CalcColMeansF64(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch09_06");
     CalcColMeansF64();
     return 0;
 }

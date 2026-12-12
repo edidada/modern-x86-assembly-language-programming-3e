@@ -58,7 +58,7 @@ static void MatrixVecMulF32(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch11_06");
     try
     {
         MatrixVecMulF32();

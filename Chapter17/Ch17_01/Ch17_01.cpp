@@ -54,7 +54,7 @@ static void CalcResult(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch17_01");
     try
     {
         CalcResult();

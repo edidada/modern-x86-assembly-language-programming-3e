@@ -43,7 +43,7 @@ static void ShiftU16(void)
 
 int main()
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch08_04");
     std::cout << "----- Results for Ch08_04 -----\n";
 
     ShiftU16();

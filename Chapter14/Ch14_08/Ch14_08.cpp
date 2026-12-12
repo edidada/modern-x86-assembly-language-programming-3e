@@ -59,7 +59,7 @@ static void MatrixVecMulF64(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch14_08");
     try
     {
         MatrixVecMulF64();

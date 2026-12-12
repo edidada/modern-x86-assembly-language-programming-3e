@@ -81,7 +81,7 @@ static void AbsImage(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch16_03");
     try
     {
         AbsImage();

@@ -40,7 +40,7 @@ static void CalcMeanU8(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch08_06");
     std::cout << "----- Results for Ch08_06 -----\n";
 
     CalcMeanU8();

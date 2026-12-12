@@ -45,7 +45,7 @@ static void MatrixMulF32(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch11_02");
     try
     {
         MatrixMulF32();

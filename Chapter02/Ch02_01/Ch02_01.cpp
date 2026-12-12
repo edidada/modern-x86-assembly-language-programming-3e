@@ -7,7 +7,7 @@
 
 int main()
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch02_01");
     int a = 10;
     int b = 40;
     int c = 9;

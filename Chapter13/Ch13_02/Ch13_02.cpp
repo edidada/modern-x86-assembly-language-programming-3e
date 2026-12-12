@@ -113,7 +113,7 @@ static void MaskOpI64c(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch13_02");
     std::cout << "----- Results for Ch13_02 -----\n";
 
     MaskOpI64a();

@@ -9,7 +9,7 @@
 
 int main()
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch06_05");
     int8_t a = 10, e = -51;
     int16_t b = -21, f = 68;
     int32_t c = -37, g = -73;

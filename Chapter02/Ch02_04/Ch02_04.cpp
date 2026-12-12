@@ -8,7 +8,7 @@
 
 int main()
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch02_04");
     long long a = 10;
     long long b = 40;
     long long c = 9;

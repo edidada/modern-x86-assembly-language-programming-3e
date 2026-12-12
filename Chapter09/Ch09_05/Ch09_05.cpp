@@ -37,7 +37,7 @@ static void CalcDistances(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch09_05");
     CalcDistances();
     return 0;
 }

@@ -10,7 +10,7 @@
 
 int main()
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch07_01");
     constexpr size_t n = 19;
     float x[n], y[n], z1[n], z2[n];
 

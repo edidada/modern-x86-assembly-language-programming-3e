@@ -51,7 +51,7 @@ static void CalcCovMatF64(void)
 
 int main(void)
 {
-    ModX86AsmLog log;
+    ModX86AsmLog log("Ch11_08");
     try
     {
         CalcCovMatF64();
