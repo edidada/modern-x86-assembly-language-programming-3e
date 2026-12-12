@@ -2,6 +2,7 @@ name: Linux CMake build and test
 
 on:
   push:
+    branches: [edidada/main]
   pull_request:
   workflow_dispatch:
 
@@ -20,7 +21,7 @@ jobs:
 
     steps:
       - name: Check out source
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Install toolchain
         run: |
