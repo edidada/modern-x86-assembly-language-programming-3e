@@ -81,6 +81,29 @@ r8  = 0x9  (c=9)      r9  = 0x6  (d=6)
 
 减噪办法：右键 `Variables` 面板 → `Registers` → 选择寄存器集，只留通用寄存器；或直接在面板顶部输入 `rcx` 过滤；把关心的几个 `Add to Watches` 常驻。用 AVX-512 的章节（Chapter13–15）才会多出 `ymm`/`zmm` 集。
 
+### 为什么显示的是 rax，而不是 ax / eax
+
+`ax`、`eax` 和 `rax` 是**同一个寄存器的不同宽度切片**，不是三组寄存器。x86-64 的物理寄存器是 64 位，`eax` 是它的低 32 位，`ax` 是最低 16 位，`al`/`ah` 是低 8 / 次低 8 位；调试器按当前模式的架构寄存器名列出，所以只有 64 位名字。
+
+| 宽度 | 名字 | 例子 | 在本例 `:14` 的值 |
+|---|---|---|---|
+| 64 位 | `rax` / `rcx` / `rdx` / `r8` … | `mov rax,rcx` | `rax = 0x2a` |
+| 32 位 | `eax` / `ecx` / `edx` / `r8d` … | `add ecx,edx` | `ecx = 0x32` |
+| 16 位 | `ax` / `cx` / `dx` / `r8w` … | `mov ax,cx` | `ax = 0x002a` |
+| 8 位 | `al`/`ah` / `r8b` … | `mov al,cl` | `al = 0x2a` |
+
+历史原因：8086 只有 16 位 `AX/BX/CX/DX/SI/DI/BP/SP`；80386 扩到 32 位时加 `E` 前缀（extended）；AMD64 扩到 64 位时改用 `R` 前缀，并把 `eip/eflags` 改成 `rip/rflags`，另加 `r8–r15`。
+
+写 32 位寄存器会把高 32 位清零（Intel 规则），写 16/8 位则**保留**高位，所以 `rax` 显示的是干净的 `0x2a`；反过来 `mov ax,1` 会让 `rax` 高位留下旧值。
+
+调试器里想看低 16 位，不能直接写 `ax`。这个 LLDB 的 x86-64 上下文只有 64 位寄存器名，`register read ax` / `eax` 会报 `Invalid register name`，要用切片：
+
+```
+expr -- (unsigned short)$rax      # 相当于 ax
+expr -- (unsigned char)$rax       # 相当于 al
+expr -- (unsigned int)$rcx        # 相当于 ecx
+```
+
 两个必须知道的限制：
 
 - **汇编帧里看不到 C++ 局部变量**。在 `AddSubI32_a()` 帧执行 `frame variable` 返回空，要看 `a/b/c/d` 得切到 `main()` 帧（实测：切过去后 `a = 10`、`b = 40` 正常显示）。所以常规做法是"汇编帧看寄存器，C++ 帧看变量"。
