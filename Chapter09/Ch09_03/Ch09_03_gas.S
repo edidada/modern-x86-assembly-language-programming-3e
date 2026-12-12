@@ -47,8 +47,8 @@ F64_F32:
 InvalidCvtOp:
     xorl %eax, %eax
     ret
-    .balign 8
     .data
+    .balign 8
 CvtOpTable:
     .quad I32_F32, F32_I32
     .quad I32_F64, F64_I32

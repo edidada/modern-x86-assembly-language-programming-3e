@@ -4,8 +4,8 @@
 //------------------------------------------------------------------------------
 
 #include "ModX86Asm3eGAS.inc"
-    .balign 32
     .section .rodata
+    .balign 32
 Mat4x4I:
     .double 1.0, 0.0, 0.0, 0.0
     .double 0.0, 1.0, 0.0, 0.0

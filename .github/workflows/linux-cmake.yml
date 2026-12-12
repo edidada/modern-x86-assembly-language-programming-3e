@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   build-and-test:
-    name: Ubuntu / GCC / NASM
+    name: Ubuntu / GCC / NASM + GNU as (GAS)
     runs-on: ubuntu-latest
     timeout-minutes: 90
 
@@ -29,13 +29,29 @@ jobs:
           sudo apt-get install -y --no-install-recommends nasm libpng-dev
           cmake --version | head -n 1
           nasm -v
+          as --version | head -n 1
           g++ --version | head -n 1
 
       - name: Configure
-        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release 2>&1 | tee configure.log
+
+      - name: Verify GNU as (GAS) variants configured
+        run: |
+          gas_line="$(grep -E 'configured [0-9]+ GNU as \(GAS\) variants' configure.log || true)"
+          echo "$gas_line"
+          test -n "$gas_line" || { echo "::error::no GAS variants were configured"; exit 1; }
+          gas_count="$(echo "$gas_line" | grep -oE 'configured [0-9]+' | grep -oE '[0-9]+')"
+          echo "GAS variant count: $gas_count"
+          test "$gas_count" -gt 0 || { echo "::error::GAS variant count is zero"; exit 1; }
 
       - name: Build
         run: cmake --build build --parallel "$(nproc)"
+
+      - name: Verify GAS executables built
+        run: |
+          gas_bins="$(find build/bin -maxdepth 1 -type f -name '*_gas' | wc -l)"
+          echo "GAS executables: $gas_bins"
+          test "$gas_bins" -gt 0 || { echo "::error::no *_gas executables were built"; exit 1; }
 
       - name: Detect AVX-512 support
         id: cpu
@@ -43,22 +59,28 @@ jobs:
           grep -m1 'model name' /proc/cpuinfo || true
           if grep -qw avx512f /proc/cpuinfo; then
             echo "avx512=true" >> "$GITHUB_OUTPUT"
+            echo "ctest_label_args=" >> "$GITHUB_OUTPUT"
           else
             echo "avx512=false" >> "$GITHUB_OUTPUT"
+            echo "ctest_label_args=-LE avx512" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Run all tests (AVX-512 capable CPU)
-        if: steps.cpu.outputs.avx512 == 'true'
-        run: ctest --test-dir build --output-on-failure --parallel "$(nproc)"
+      - name: Run GNU as (GAS) tests
+        run: |
+          ctest --test-dir build --output-on-failure -R '_gas$' \
+            --parallel "$(nproc)" ${{ steps.cpu.outputs.ctest_label_args }}
 
-      - name: Run tests (CPU without AVX-512)
-        if: steps.cpu.outputs.avx512 != 'true'
-        run: ctest --test-dir build --output-on-failure --parallel "$(nproc)" -LE avx512
+      - name: Run NASM tests
+        run: |
+          ctest --test-dir build --output-on-failure -E '_gas$' \
+            --parallel "$(nproc)" ${{ steps.cpu.outputs.ctest_label_args }}
 
       - name: Upload CTest log on failure
         if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: ctest-log
-          path: build/Testing/Temporary/
+          path: |
+            build/Testing/Temporary/
+            configure.log
           if-no-files-found: ignore

@@ -98,8 +98,8 @@ LL1_6:
 Done:
     vzeroupper
     ret
-    .balign 8
     .data
+    .balign 8
 CmpOpTable:
     .quad CmpEQ
     .quad CmpNE

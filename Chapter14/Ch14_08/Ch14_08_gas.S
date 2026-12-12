@@ -4,8 +4,8 @@
 //------------------------------------------------------------------------------
 
 #include "ModX86Asm3eGAS.inc"
-    .balign 64
     .section .rodata
+    .balign 64
 MatIndCol0:
     .quad 0, 4,  8, 12, 0, 4,  8, 12
 MatIndCol1:
