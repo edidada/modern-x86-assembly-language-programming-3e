@@ -1,6 +1,6 @@
 ========================================
 example : Ch16_01
-started : 2026-12-12T20:03:49Z
+started : 2026-12-12T20:22:04Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter16\Ch16_01
@@ -8,10 +8,10 @@ log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-l
 ========================================
 ----- Results for Ch16_01 -----
 
-max_leaf:         36
-Processor vendor: GenuineIntel
-Processor brand:  Intel(R) Xeon(R) 6973P-C
+max_leaf:         13
+Processor vendor: AuthenticAMD
+Processor brand:  AMD EPYC 9V45 96-Core Processor                
 
 ----------------------------------------
-finished: 2026-12-12T20:03:49Z
+finished: 2026-12-12T20:22:04Z
 elapsed : 1 ms

@@ -1,6 +1,6 @@
 ========================================
 example : Ch11_01
-started : 2026-12-12T20:01:19Z
+started : 2026-12-12T20:20:15Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter11\Ch11_01
@@ -14,8 +14,8 @@ slope m2:       -1.00874909
 intercept b2:  196.22610714
 
 Running benchmark function CalcLeastSquares_bm() - please wait
-Benchmark times save to file @Ch11_01_CalcLeastSquares_bm_runnervm97w80_2026-12-12_20-01-36.csv
+Benchmark times save to file @Ch11_01_CalcLeastSquares_bm_runnervm97w80_2026-12-12_20-20-20.csv
 
 ----------------------------------------
-finished: 2026-12-12T20:01:36Z
-elapsed : 17334 ms
+finished: 2026-12-12T20:20:20Z
+elapsed : 5486 ms
