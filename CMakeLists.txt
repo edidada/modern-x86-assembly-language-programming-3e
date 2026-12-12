@@ -152,6 +152,13 @@ foreach(example_project_file ${example_project_files})
             target_compile_options(${example_name} PRIVATE
                 $<$<COMPILE_LANGUAGE:ASM_MASM>:/I${masm_include}>)
         endforeach()
+
+        # CodeView line info for the .asm sources in Debug builds, so the
+        # debugger (Visual Studio or CLion's LLDB) can stop on and step
+        # through assembly source lines instead of only showing disassembly.
+        # Release builds are unaffected.
+        target_compile_options(${example_name} PRIVATE
+            $<$<AND:$<COMPILE_LANGUAGE:ASM_MASM>,$<CONFIG:Debug>>:/Zi>)
     else()
         foreach(cxx_flag -O3 -Wall -Wextra -g)
             target_compile_options(${example_name} PRIVATE
