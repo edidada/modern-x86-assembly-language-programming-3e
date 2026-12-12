@@ -6,6 +6,7 @@
 #include <numbers>
 #include "Ch09_03.h"
 #include "XmmVal.h"
+#include "ModX86AsmLog.h"
 
 static void PackedConvertF32(void)
 {
@@ -77,6 +78,7 @@ static void PackedConvertF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch09_03");
     std::cout << "----- Results for Ch09_03 -----\n";
 
     PackedConvertF32();

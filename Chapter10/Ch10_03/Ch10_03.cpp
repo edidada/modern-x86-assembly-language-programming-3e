@@ -8,6 +8,7 @@
 #include <stdexcept>
 #include "Ch10_03.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 static void ClipPixels(void)
 {
@@ -58,6 +59,7 @@ static void ClipPixels(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch10_03");
     try
     {
         ClipPixels();

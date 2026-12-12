@@ -4,9 +4,11 @@
 
 #include <iostream>
 #include "Ch16_01.h"
+#include "ModX86AsmLog.h"
 
 int main(void)
 {
+    ModX86AsmLog log("Ch16_01");
     char vendor[13];
     char brand[49];
     constexpr size_t vendor_len = sizeof(vendor);

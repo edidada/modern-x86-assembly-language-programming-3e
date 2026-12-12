@@ -5,9 +5,11 @@
 #include <iostream>
 #include <iomanip>
 #include "Ch06_01.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch06_01");
     int8_t a = 10, e = -20;
     int16_t b = -200, f = 400;
     int32_t c = -300, g = -600;

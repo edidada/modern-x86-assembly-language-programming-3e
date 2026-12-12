@@ -8,6 +8,7 @@
 #include "Ch10_04.h"
 #include "ImageMatrix.h"
 #include "MF.h"
+#include "ModX86AsmLog.h"
 
 // Test image file
 const char* c_TestImageFileName = "../../Data/TestImageA.png";
@@ -58,6 +59,7 @@ static void ConvertRgbToGs(void)
 
 int main()
 {
+    ModX86AsmLog log("Ch10_04");
     try
     {
         ConvertRgbToGs();

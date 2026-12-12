@@ -5,6 +5,7 @@
 #include <iostream>
 #include <iomanip>
 #include "Ch05_01.h"
+#include "ModX86AsmLog.h"
 
 static void ConvertFtoC(void)
 {
@@ -52,6 +53,7 @@ static void ConvertCtoF(void)
 
 int main()
 {
+    ModX86AsmLog log("Ch05_01");
     std::cout << "----- Results for Ch05_01 -----\n";
 
     ConvertFtoC();

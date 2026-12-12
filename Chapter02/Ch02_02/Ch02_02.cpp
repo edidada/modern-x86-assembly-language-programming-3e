@@ -3,9 +3,11 @@
 //-----------------------------------------------------------------------------
 
 #include "Ch02_02.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch02_02");
     unsigned int a = 0xffffffff;
     unsigned int b = 0x12345678;
     unsigned int c = 0x87654321;

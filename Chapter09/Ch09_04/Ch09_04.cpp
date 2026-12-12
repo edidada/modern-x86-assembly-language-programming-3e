@@ -6,6 +6,7 @@
 #include <iomanip>
 #include "Ch09_04.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 static void CalcMeanStDevF64(void)
 {
@@ -42,6 +43,7 @@ static void CalcMeanStDevF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch09_04");
     CalcMeanStDevF64();
     return 0;
 }

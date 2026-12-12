@@ -6,6 +6,7 @@
 #include <cstddef>
 #include <cstdint>
 #include "Ch10_02.h"
+#include "ModX86AsmLog.h"
 
 static void ZeroExtU8_U16(void)
 {
@@ -105,6 +106,7 @@ static void SignExtI16_I64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch10_02");
     std::cout << "----- Results for Ch10_02 -----\n";
 
     ZeroExtU8_U16();

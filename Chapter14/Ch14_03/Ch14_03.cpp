@@ -4,9 +4,11 @@
 
 #include "Ch14_03.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 int main(void)
 {
+    ModX86AsmLog log("Ch14_03");
     // Allocate and initialize test arrays
     constexpr size_t n = c_NumPoints;
 

@@ -5,9 +5,11 @@
 #include <iostream>
 #include <iomanip>
 #include "Ch06_04.h"
+#include "ModX86AsmLog.h"
 
 int main(void)
 {
+    ModX86AsmLog log("Ch06_04");
     constexpr int n = 6;
     constexpr double ht[n] = { 150, 160, 170, 180, 190, 200 };
     constexpr double wt[n] = { 50.0, 60.0, 70.0, 80.0, 90.0, 100.0 };

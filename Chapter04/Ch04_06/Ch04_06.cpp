@@ -6,6 +6,7 @@
 #include <iomanip>
 #include <cstdint>
 #include "Ch04_06.h"
+#include "ModX86AsmLog.h"
 
 static void CopyArray(void)
 {
@@ -44,6 +45,7 @@ static void FillArray(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch04_06");
     std::cout << "----- Results for Ch04_06 -----\n";
 
     CopyArray();

@@ -4,6 +4,7 @@
 
 #include <iostream>
 #include "Ch03_02.h"
+#include "ModX86AsmLog.h"
 
 static void CalcResultI64(void)
 {
@@ -39,6 +40,7 @@ static void CalcResultU64(void)
 
 int main()
 {
+    ModX86AsmLog log("Ch03_02");
     std::cout << "----- Results for Ch03_02 -----\n";
 
     CalcResultI64();

@@ -6,6 +6,7 @@
 #include <iomanip>
 #include <cstring>
 #include "Ch16_02.h"
+#include "ModX86AsmLog.h"
 
 const char* s_FlagNames[CpuidFlags::NUM_FLAGS]
 {
@@ -25,6 +26,7 @@ const char* s_FlagNames[CpuidFlags::NUM_FLAGS]
 
 int main(void)
 {
+    ModX86AsmLog log("Ch16_02");
     char vendor[13];
     char brand[49];
     constexpr size_t vendor_len = sizeof(vendor);

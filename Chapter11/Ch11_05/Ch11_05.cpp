@@ -5,6 +5,7 @@
 #include <iostream>
 #include <iomanip>
 #include "Ch11_05.h"
+#include "ModX86AsmLog.h"
 
 static void MatrixMul4x4F64(void)
 {
@@ -43,6 +44,7 @@ static void MatrixMul4x4F64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch11_05");
     try
     {
         MatrixMul4x4F64();

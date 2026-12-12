@@ -5,6 +5,7 @@
 #include <iostream>
 #include <iomanip>
 #include "Ch14_04.h"
+#include "ModX86AsmLog.h"
 
 static void CalcCovMatF64(void)
 {
@@ -51,6 +52,7 @@ static void CalcCovMatF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch14_04");
     try
     {
         CalcCovMatF64();

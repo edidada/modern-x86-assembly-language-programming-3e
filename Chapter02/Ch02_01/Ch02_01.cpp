@@ -3,9 +3,11 @@
 //-----------------------------------------------------------------------------
 
 #include "Ch02_01.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch02_01");
     int a = 10;
     int b = 40;
     int c = 9;

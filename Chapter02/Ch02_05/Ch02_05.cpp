@@ -4,9 +4,11 @@
 
 #include <iostream>
 #include "Ch02_05.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch02_05");
     constexpr int a_vals[] {47, -291, 19, 247 };
     constexpr int b_vals[] {13, 7, 0, 85 };
     constexpr int n = sizeof(a_vals) / sizeof(int);

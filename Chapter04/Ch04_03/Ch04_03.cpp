@@ -4,9 +4,11 @@
 
 #include <iostream>
 #include "Ch04_03.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch04_03");
     constexpr size_t m = 6;
     constexpr size_t n = 3;
     constexpr int32_t x[n][m]

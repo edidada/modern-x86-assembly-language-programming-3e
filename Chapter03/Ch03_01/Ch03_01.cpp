@@ -4,6 +4,7 @@
 
 #include <iostream>
 #include "Ch03_01.h"
+#include "ModX86AsmLog.h"
 
 static void StackExample1(void)
 {
@@ -31,6 +32,7 @@ static void StackExample2(void)
 
 int main()
 {
+    ModX86AsmLog log("Ch03_01");
     std::cout << "----- Results for Ch03_01 ----\n";
 
     StackExample1();

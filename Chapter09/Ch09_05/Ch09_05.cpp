@@ -4,6 +4,7 @@
 
 #include "Ch09_05.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 static void CalcDistances(void)
 {
@@ -36,6 +37,7 @@ static void CalcDistances(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch09_05");
     CalcDistances();
     return 0;
 }

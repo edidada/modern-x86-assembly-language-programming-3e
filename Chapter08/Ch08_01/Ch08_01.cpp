@@ -4,6 +4,7 @@
 
 #include <iostream>
 #include "Ch08_01.h"
+#include "ModX86AsmLog.h"
 
 static void AddI16(void)
 {
@@ -60,6 +61,7 @@ static void SubI16(void)
 
 int main()
 {
+    ModX86AsmLog log("Ch08_01");
     std::cout << "----- Results for Ch08_01 -----\n";
 
     AddI16();

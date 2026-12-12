@@ -5,6 +5,7 @@
 #include <iostream>
 #include <iomanip>
 #include "Ch08_02.h"
+#include "ModX86AsmLog.h"
 
 static void MulI16(void)
 {
@@ -95,6 +96,7 @@ static void MulI32b(void)
 
 int main()
 {
+    ModX86AsmLog log("Ch08_02");
     std::cout << "----- Results for Ch08_02 -----\n";
 
     MulI16();

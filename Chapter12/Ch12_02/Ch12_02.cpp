@@ -7,6 +7,7 @@
 #include <stdexcept>
 #include <string>
 #include "Ch12_02.h"
+#include "ModX86AsmLog.h"
 
 void Mat4x4InvF64(const MatrixF64& m, const char* msg)
 {
@@ -104,6 +105,7 @@ static void Mat4x4InvF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch12_02");
     try
     {
         Mat4x4InvF64();

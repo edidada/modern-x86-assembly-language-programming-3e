@@ -1,0 +1,184 @@
+name: Run all examples and refresh logs
+
+# Every example now tees its console output into a log file through
+# Include/ModX86AsmLog.h.  This workflow builds in Release, runs all 88
+# examples, and publishes the log files under Results/<platform>/ so the
+# actual program output stays tracked in git.
+#
+# Logging backend: with -DX86ASM_LOG_WITH_SPDLOG=ON the logs are written by
+# spdlog (Linux / Windows / macOS compatible); without it the header falls back
+# to std::ofstream.
+#
+# The examples are run through ctest: it already starts each program in its own
+# source directory, which the image examples need for "../../Data/...".
+#
+# macOS is not in the matrix because the book's Linux sources are NASM elf64
+# and only assemble on a Windows or Linux host.  The logging header itself has
+# no platform-specific code.
+
+on:
+  push:
+    branches: [edidada/main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: run-examples
+  cancel-in-progress: false
+
+jobs:
+  run:
+    name: ${{ matrix.label }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            label: linux-x64
+          - os: windows-latest
+            label: windows-x64
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Install Linux dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y nasm libpng-dev
+
+      - name: Configure (Linux)
+        if: runner.os == 'Linux'
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE=Release -DX86ASM_LOG_WITH_SPDLOG=ON
+
+      - name: Configure (Windows)
+        if: runner.os == 'Windows'
+        run: cmake -S . -B build -A x64 -DX86ASM_LOG_WITH_SPDLOG=ON
+
+      - name: Build (Linux)
+        if: runner.os == 'Linux'
+        run: cmake --build build --parallel
+
+      - name: Build (Windows)
+        if: runner.os == 'Windows'
+        run: cmake --build build --config Release --parallel
+
+      - name: Detect AVX-512 support
+        id: cpu
+        shell: bash
+        run: |
+          if [ "${{ runner.os }}" = "Linux" ]; then
+            if grep -qw avx512f /proc/cpuinfo; then
+              echo "avx512=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "avx512=false" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            if [ "$(powershell -NoProfile -Command '[System.Runtime.Intrinsics.X86.Avx512F]::IsSupported.ToString().ToLower()')" = "true" ]; then
+              echo "avx512=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "avx512=false" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      - name: Run all examples (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        env:
+          AVX512: ${{ steps.cpu.outputs.avx512 }}
+          MODX86ASM_LOG_DIR: ${{ github.workspace }}/Results/${{ matrix.label }}
+        run: |
+          set -o pipefail
+          mkdir -p "$MODX86ASM_LOG_DIR"
+          opts=(--test-dir build -C Release --output-on-failure --parallel "$(nproc)")
+          if [ "$AVX512" != "true" ]; then
+            opts+=(-LE avx512)
+          fi
+          ctest "${opts[@]}" 2>&1 | tee "$MODX86ASM_LOG_DIR/ctest.log"
+
+      - name: Run all examples (Windows)
+        if: runner.os == 'Windows'
+        shell: pwsh
+        env:
+          AVX512: ${{ steps.cpu.outputs.avx512 }}
+          MODX86ASM_LOG_DIR: ${{ github.workspace }}/Results/${{ matrix.label }}
+        run: |
+          New-Item -ItemType Directory -Force -Path $env:MODX86ASM_LOG_DIR | Out-Null
+          $ctestArgs = @("--test-dir", "build", "-C", "Release",
+                         "--output-on-failure", "--parallel", $env:NUMBER_OF_PROCESSORS)
+          if ($env:AVX512 -ne "true") { $ctestArgs += @("-LE", "avx512") }
+          & ctest @ctestArgs 2>&1 | Tee-Object -FilePath "$env:MODX86ASM_LOG_DIR\ctest.log"
+          if ($LASTEXITCODE -ne 0) { throw "ctest failed with exit code $LASTEXITCODE" }
+
+      - name: Report collected logs
+        if: always()
+        shell: bash
+        run: |
+          dir="Results/${{ matrix.label }}"
+          if [ -d "$dir" ]; then
+            count=$(find "$dir" -name '*.log' | wc -l)
+            echo "### ${{ matrix.label }}: $count log files" >> "$GITHUB_STEP_SUMMARY"
+            echo "| example | bytes |" >> "$GITHUB_STEP_SUMMARY"
+            echo "| --- | ---: |" >> "$GITHUB_STEP_SUMMARY"
+            for f in $(find "$dir" -name '*.log' -size +0 | sort | head -20); do
+              echo "| $(basename "$f") | $(wc -c < "$f") |" >> "$GITHUB_STEP_SUMMARY"
+            done
+            if [ "$count" -eq 0 ]; then
+              echo "no log files were produced" >> "$GITHUB_STEP_SUMMARY"
+              exit 1
+            fi
+          else
+            echo "no results directory" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ matrix.label }}
+          path: Results
+          if-no-files-found: warn
+
+  publish:
+    name: Commit logs
+    needs: run
+    if: always() && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Collect artifacts
+        uses: actions/download-artifact@v4
+        with:
+          pattern: results-*
+          merge-multiple: true
+          path: Results
+
+      - name: Commit refreshed logs
+        shell: bash
+        run: |
+          if [ ! -d Results ]; then
+            echo "no results to commit"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A Results
+
+          if git diff --cached --quiet; then
+            echo "logs unchanged, nothing to commit"
+            exit 0
+          fi
+
+          git commit -m "logs: refresh example output ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

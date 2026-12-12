@@ -4,9 +4,11 @@
 
 #include <iostream>
 #include "Ch04_04.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch04_04");
     const char* test_string =
     {
         "azure, beige, black, blue, brown\n"

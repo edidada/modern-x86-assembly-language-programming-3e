@@ -4,9 +4,11 @@
 
 #include <iostream>
 #include "Ch02_04.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch02_04");
     long long a = 10;
     long long b = 40;
     long long c = 9;

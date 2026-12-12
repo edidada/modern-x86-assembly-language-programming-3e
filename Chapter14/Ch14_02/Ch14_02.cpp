@@ -8,6 +8,7 @@
 #include <limits>
 #include <numbers>
 #include "Ch14_02.h"
+#include "ModX86AsmLog.h"
 
 static const char* c_CmpStr[8] = { "EQ", "NE", "LT", "LE", "GT", "GE", "OD", "UO" };
 
@@ -107,6 +108,7 @@ static void CompareF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch14_02");
     std::cout << "----- Results for Ch14_02 -----\n";
 
     CompareF32();

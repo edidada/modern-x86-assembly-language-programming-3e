@@ -6,6 +6,7 @@
 #include <iomanip>
 #include "Ch11_01.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 static void CalcLeastSquares(void)
 {
@@ -37,6 +38,7 @@ static void CalcLeastSquares(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch11_01");
     try
     {
         CalcLeastSquares();

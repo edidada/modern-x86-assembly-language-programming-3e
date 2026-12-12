@@ -8,6 +8,7 @@
 #include <vector>
 #include "Ch12_03.h"
 #include "MT_Convolve.h"
+#include "ModX86AsmLog.h"
 
 static void Convolve1D_F32(void)
 {
@@ -53,6 +54,7 @@ static void Convolve1D_F32(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch12_03");
     try
     {
         Convolve1D_F32();

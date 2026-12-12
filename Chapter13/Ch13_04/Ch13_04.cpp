@@ -7,6 +7,7 @@
 #include <stdexcept>
 #include "Ch13_04.h"
 #include "ImageMatrix.h"
+#include "ModX86AsmLog.h"
 
 const char* g_ImageFileName = "../../Data/TestImageB.png";
 
@@ -69,6 +70,7 @@ static void CalcImageStats(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch13_04");
     try
     {
         CalcImageStats();

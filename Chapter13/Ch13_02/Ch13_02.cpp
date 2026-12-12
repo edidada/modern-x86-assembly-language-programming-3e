@@ -7,6 +7,7 @@
 #include <cstdint>
 #include <cstddef>
 #include "Ch13_02.h"
+#include "ModX86AsmLog.h"
 
 static void MaskOpI64a(void)
 {
@@ -112,6 +113,7 @@ static void MaskOpI64c(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch13_02");
     std::cout << "----- Results for Ch13_02 -----\n";
 
     MaskOpI64a();

@@ -6,6 +6,7 @@
 #include <iomanip>
 #include <vector>
 #include "Ch05_07.h"
+#include "ModX86AsmLog.h"
 
 static void CalcMeanStDevF64(void)
 {
@@ -42,6 +43,7 @@ static void CalcMeanStDevF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch05_07");
     CalcMeanStDevF64();
     return 0;
 }

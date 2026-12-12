@@ -10,6 +10,7 @@
 #include <stdexcept>
 #include "Ch16_05.h"
 #include "StringGenerator.h"
+#include "ModX86AsmLog.h"
 
 static void ReplaceChar(void)
 {
@@ -64,6 +65,7 @@ static void ReplaceChar(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch16_05");
     try
     {
         ReplaceChar();

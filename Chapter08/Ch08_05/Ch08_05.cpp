@@ -5,6 +5,7 @@
 #include <iostream>
 #include "Ch08_05.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 static void CalcMinMaxU8()
 {
@@ -33,6 +34,7 @@ static void CalcMinMaxU8()
 
 int main(void)
 {
+    ModX86AsmLog log("Ch08_05");
     std::cout << "----- Results for Ch08_05 -----\n";
 
     CalcMinMaxU8();

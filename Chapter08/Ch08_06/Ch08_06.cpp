@@ -6,6 +6,7 @@
 #include <iomanip>
 #include "Ch08_06.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 static void CalcMeanU8(void)
 {
@@ -39,6 +40,7 @@ static void CalcMeanU8(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch08_06");
     std::cout << "----- Results for Ch08_06 -----\n";
 
     CalcMeanU8();

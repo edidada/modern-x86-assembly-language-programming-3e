@@ -8,6 +8,7 @@
 #include "Ch11_07.h"
 #include "MatrixF64.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 static void MatrixVecMulF64(void)
 {
@@ -57,6 +58,7 @@ static void MatrixVecMulF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch11_07");
     try
     {
         MatrixVecMulF64();

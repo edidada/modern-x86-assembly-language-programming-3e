@@ -5,6 +5,7 @@
 #include <iostream>
 #include <numbers>
 #include "Ch14_01.h"
+#include "ModX86AsmLog.h"
 
 static void PackedMathF32(void)
 {
@@ -98,6 +99,7 @@ static void PackedMathF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch14_01");
     std::cout << "----- Results for Ch14_01 -----\n\n";
 
     PackedMathF32();

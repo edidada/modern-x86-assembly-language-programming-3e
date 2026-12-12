@@ -4,9 +4,11 @@
 
 #include <iostream>
 #include "Ch03_03.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch03_03");
     std::cout << "----- Results for Ch03_03 -----\n";
 
     // Initialize g_SumPrimes_a (defined in assembly langage file)

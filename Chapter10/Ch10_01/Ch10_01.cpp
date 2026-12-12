@@ -7,6 +7,7 @@
 #include <string>
 #include <cstddef>
 #include "Ch10_01.h"
+#include "ModX86AsmLog.h"
 
 static const std::string c_Line(75, '-');
 
@@ -97,6 +98,7 @@ static void MathI32(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch10_01");
     std::cout << "----- Results for Ch10_01 -----\n";
 
     MathI16();

@@ -7,6 +7,7 @@
 #include "Ch13_05.h"
 #include "ImageMatrix.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 const char* g_ImageFileName = "../../Data/TestImageB.png";
 
@@ -33,6 +34,7 @@ static void BuildHistogram(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch13_05");
     try
     {
         BuildHistogram();

@@ -2,3 +2,5 @@
 /build/
 .idea/
 .workbuddy/
+# Example log files written by Include/ModX86AsmLog.h
+Logs/

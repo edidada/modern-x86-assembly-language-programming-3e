@@ -5,6 +5,7 @@
 #include <iostream>
 #include <iomanip>
 #include "Ch16_04.h"
+#include "ModX86AsmLog.h"
 
 void VecCrossProducts()
 {
@@ -36,6 +37,7 @@ void VecCrossProducts()
 
 int main(void)
 {
+    ModX86AsmLog log("Ch16_04");
     try
     {
         VecCrossProducts();

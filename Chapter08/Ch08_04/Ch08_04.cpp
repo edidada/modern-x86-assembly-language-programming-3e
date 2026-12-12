@@ -4,6 +4,7 @@
 
 #include <iostream>
 #include "Ch08_04.h"
+#include "ModX86AsmLog.h"
 
 static void ShiftU16(void)
 {
@@ -42,6 +43,7 @@ static void ShiftU16(void)
 
 int main()
 {
+    ModX86AsmLog log("Ch08_04");
     std::cout << "----- Results for Ch08_04 -----\n";
 
     ShiftU16();

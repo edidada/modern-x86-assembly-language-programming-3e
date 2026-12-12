@@ -8,6 +8,7 @@
 #include <limits>
 #include <numbers>
 #include "Ch09_02.h"
+#include "ModX86AsmLog.h"
 
 static const char* c_CmpStr[8] =
 {
@@ -94,6 +95,7 @@ static void PackedCompareF64()
 
 int main(void)
 {
+    ModX86AsmLog log("Ch09_02");
     std::cout << "----- Results for Ch09_02 -----\n";
 
     PackedCompareF32();

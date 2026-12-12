@@ -4,9 +4,11 @@
 
 #include <iostream>
 #include "Ch03_04.h"
+#include "ModX86AsmLog.h"
 
 int main(void)
 {
+    ModX86AsmLog log("Ch03_04");
     constexpr int32_t a_vals[] { 2,   -3,  17, -47 };
     constexpr int32_t b_vals[] { 15, -22,  37, -16 };
     constexpr int32_t c_vals[] { 8,   28, -11,  -9 };

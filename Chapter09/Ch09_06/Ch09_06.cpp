@@ -3,6 +3,7 @@
 //-----------------------------------------------------------------------------
 
 #include "Ch09_06.h"
+#include "ModX86AsmLog.h"
 
 static void CalcColMeansF64(void)
 {
@@ -22,6 +23,7 @@ static void CalcColMeansF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch09_06");
     CalcColMeansF64();
     return 0;
 }

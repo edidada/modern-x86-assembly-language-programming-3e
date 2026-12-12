@@ -6,9 +6,11 @@
 #include <iomanip>
 #include <string>
 #include "Ch07_01.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch07_01");
     constexpr size_t n = 19;
     float x[n], y[n], z1[n], z2[n];
 

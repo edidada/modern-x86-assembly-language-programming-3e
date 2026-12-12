@@ -7,6 +7,7 @@
 #include <string>
 #include <numbers>
 #include "Ch09_01.h"
+#include "ModX86AsmLog.h"
 
 static const char* c_OprStr[8] =
 {
@@ -91,6 +92,7 @@ static void PackedMathF64(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch09_01");
     std::cout << "----- Results for Ch09_01 -----\n";
 
     PackedMathF32();

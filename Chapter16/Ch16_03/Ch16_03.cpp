@@ -9,6 +9,7 @@
 #include "AlignedMem.h"
 #include "ImageMatrix.h"
 #include "MF.h"
+#include "ModX86AsmLog.h"
 
 const char* g_ImageFileName0 = "../../Data/TestImageD0.png";
 const char* g_ImageFileName1 = "../../Data/TestImageD1.png";
@@ -80,6 +81,7 @@ static void AbsImage(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch16_03");
     try
     {
         AbsImage();

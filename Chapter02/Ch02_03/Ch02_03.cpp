@@ -4,9 +4,11 @@
 
 #include <iostream>
 #include "Ch02_03.h"
+#include "ModX86AsmLog.h"
 
 int main(void)
 {
+    ModX86AsmLog log("Ch02_03");
     int rc;
     unsigned int a, count, a_shl, a_shr;
 

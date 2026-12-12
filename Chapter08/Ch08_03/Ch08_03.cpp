@@ -4,6 +4,7 @@
 
 #include <iostream>
 #include "Ch08_03.h"
+#include "ModX86AsmLog.h"
 
 static void BitwiseLogical(void)
 {
@@ -40,6 +41,7 @@ static void BitwiseLogical(void)
 
 int main()
 {
+    ModX86AsmLog log("Ch08_03");
     std::cout << "----- Results for Ch08_03 -----\n";
 
     BitwiseLogical();

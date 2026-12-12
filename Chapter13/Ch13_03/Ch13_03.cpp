@@ -7,6 +7,7 @@
 #include <stdexcept>
 #include "Ch13_03.h"
 #include "AlignedMem.h"
+#include "ModX86AsmLog.h"
 
 static void ComparePixels(void)
 {
@@ -41,6 +42,7 @@ static void ComparePixels(void)
 
 int main(void)
 {
+    ModX86AsmLog log("Ch13_03");
     try
     {
         ComparePixels();

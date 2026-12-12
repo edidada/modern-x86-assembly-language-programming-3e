@@ -9,6 +9,7 @@
 #include "Ch10_05.h"
 #include "AlignedMem.h"
 #include "MT.h"
+#include "ModX86AsmLog.h"
 
 static void ConvertU8ToF32()
 {
@@ -41,6 +42,7 @@ static void ConvertU8ToF32()
 
 int main(void)
 {
+    ModX86AsmLog log("Ch10_05");
     try
     {
         BuildLUT_U8ToF32();

@@ -4,12 +4,14 @@
 
 #include <iostream>
 #include "Ch03_05.h"
+#include "ModX86AsmLog.h"
 
 constexpr int64_t c_ValMax = 77935;
 int64_t g_ValMax = c_ValMax;        
 
 int main(void)
 {
+    ModX86AsmLog log("Ch03_05");
     constexpr int64_t n_vals[] { 3, 4, 21, 0,
         c_ValMax, c_ValMax + 1, 100, -42, };
 

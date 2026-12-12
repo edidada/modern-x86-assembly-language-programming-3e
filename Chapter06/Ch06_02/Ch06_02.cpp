@@ -5,9 +5,11 @@
 #include <iostream>
 #include <iomanip>
 #include "Ch06_02.h"
+#include "ModX86AsmLog.h"
 
 int main()
 {
+    ModX86AsmLog log("Ch06_02");
     constexpr int n = 6;
     constexpr int64_t a[n] = { 2, -2, -6, 7, 12, 5 };
     constexpr int64_t b[n] = { 3, 5, -7, 8, 4, 9 };
