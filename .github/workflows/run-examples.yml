@@ -60,17 +60,25 @@ jobs:
         if: runner.os == 'Windows'
         run: cmake -S . -B build -A x64 -DX86ASM_LOG_WITH_SPDLOG=ON
 
-      - name: Add swap (Linux)
+      - name: Ensure swap for the parallel build (Linux)
         if: runner.os == 'Linux'
         run: |
           # 172 targets (88 NASM + 84 GNU as) are compiled with -O3 and every
-          # translation unit pulls in spdlog headers; without swap the OOM
-          # killer takes down cc1plus part way through the build.
-          sudo fallocate -l 4G /swapfile
-          sudo chmod 600 /swapfile
-          sudo mkswap /swapfile
-          sudo swapon /swapfile
+          # translation unit pulls in spdlog headers; a runner image may already
+          # ship swap, in which case fallocate fails with ETXTBSY, so only add
+          # a swap file when there is less than 2 GB of it.
           free -h
+          swap_mb=$(free -m | awk '/^Swap:/ {print $2}')
+          echo "swap before: ${swap_mb} MB"
+          if [ "${swap_mb:-0}" -lt 2048 ]; then
+            sudo swapoff -a || true
+            sudo rm -f /swapfile || true
+            sudo fallocate -l 4G /swapfile || sudo dd if=/dev/zero of=/swapfile bs=1M count=4096
+            sudo chmod 600 /swapfile
+            sudo mkswap /swapfile || true
+            sudo swapon /swapfile || echo "::warning::could not enable the swap file"
+            free -h
+          fi
 
       - name: Build (Linux)
         if: runner.os == 'Linux'
