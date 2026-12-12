@@ -1,0 +1,23 @@
+========================================
+example : Ch03_02
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter03\Ch03_02
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch03_02.log
+========================================
+----- Results for Ch03_02 -----
+
+CalcResultI64 results
+a = 2, b = -3, c = 8, d = 4, e = 3, f = -7, g = -5, h = 10
+prod1 = 858
+prod2 = 858
+
+CalcResultU64 results
+a = 12, b = 17, c = 71000000, d = 90000000000, e = 101, f = 37, g = 25, h = 5
+quo1 = 536136904, rem1 = 157
+quo2 = 536136904, rem2 = 157
+
+----------------------------------------
+finished: 2026-12-12T17:35:48Z
+elapsed : 2 ms

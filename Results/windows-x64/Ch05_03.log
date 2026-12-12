@@ -1,0 +1,21 @@
+========================================
+example : Ch05_03
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter05\Ch05_03
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch05_03.log
+========================================
+----- Results for Ch05_03 -----
+i: 0 r:   0.00 vol1:      0.00 vol2:      0.00 sa1:      0.00 sa2:      0.00
+i: 1 r:   1.00 vol1:      4.19 vol2:      4.19 sa1:     12.57 sa2:     12.57
+i: 2 r:   2.00 vol1:     33.51 vol2:     33.51 sa1:     50.27 sa2:     50.27
+i: 3 r:   3.00 vol1:    113.10 vol2:    113.10 sa1:    113.10 sa2:    113.10
+i: 4 r:   5.00 vol1:    523.60 vol2:    523.60 sa1:    314.16 sa2:    314.16
+i: 5 r:  10.00 vol1:   4188.79 vol2:   4188.79 sa1:   1256.64 sa2:   1256.64
+i: 6 r:  15.00 vol1:  14137.17 vol2:  14137.17 sa1:   2827.43 sa2:   2827.43
+i: 7 r:  20.00 vol1:  33510.32 vol2:  33510.32 sa1:   5026.55 sa2:   5026.55
+
+----------------------------------------
+finished: 2026-12-12T17:35:48Z
+elapsed : 2 ms

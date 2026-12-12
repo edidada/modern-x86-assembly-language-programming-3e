@@ -1,0 +1,44 @@
+========================================
+example : Ch05_05
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter05\Ch05_05
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch05_05.log
+========================================
+
+----- Results for Ch05_05 -----
+a = 120.0
+b = 130.0
+cmp_eq  = false  cmp_ne  = true   cmp_lt  = true   cmp_le  = true   
+cmp_gt  = false  cmp_ge  = false  cmp_ord = true   cmp_uno = false  
+
+a = 250.0
+b = 240.0
+cmp_eq  = false  cmp_ne  = true   cmp_lt  = false  cmp_le  = false  
+cmp_gt  = true   cmp_ge  = true   cmp_ord = true   cmp_uno = false  
+
+a = 300.0
+b = 300.0
+cmp_eq  = true   cmp_ne  = false  cmp_lt  = false  cmp_le  = true   
+cmp_gt  = false  cmp_ge  = true   cmp_ord = true   cmp_uno = false  
+
+a = -18.0
+b = 32.0
+cmp_eq  = false  cmp_ne  = true   cmp_lt  = true   cmp_le  = true   
+cmp_gt  = false  cmp_ge  = false  cmp_ord = true   cmp_uno = false  
+
+a = -81.0
+b = -100.0
+cmp_eq  = false  cmp_ne  = true   cmp_lt  = false  cmp_le  = false  
+cmp_gt  = true   cmp_ge  = true   cmp_ord = true   cmp_uno = false  
+
+a = 42.0
+b = nan
+cmp_eq  = false  cmp_ne  = false  cmp_lt  = false  cmp_le  = false  
+cmp_gt  = false  cmp_ge  = false  cmp_ord = false  cmp_uno = true   
+
+
+----------------------------------------
+finished: 2026-12-12T17:35:48Z
+elapsed : 2 ms

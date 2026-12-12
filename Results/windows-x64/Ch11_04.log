@@ -1,0 +1,99 @@
+========================================
+example : Ch11_04
+started : 2026-12-12T17:36:13Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter11\Ch11_04
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch11_04.log
+========================================
+
+----- Results for Ch11_04 -----
+Matrix a
+        10.0          11.0          12.0          13.0
+        20.0          21.0          22.0          23.0
+        30.0          31.0          32.0          33.0
+        40.0          41.0          42.0          43.0
+
+Matrix b
+       100.0         101.0         102.0         103.0
+       200.0         201.0         202.0         203.0
+       300.0         301.0         302.0         303.0
+       400.0         401.0         402.0         403.0
+
+Matrix c1
+     12000.0       12046.0       12092.0       12138.0
+     22000.0       22086.0       22172.0       22258.0
+     32000.0       32126.0       32252.0       32378.0
+     42000.0       42166.0       42332.0       42498.0
+
+Matrix c2
+     12000.0       12046.0       12092.0       12138.0
+     22000.0       22086.0       22172.0       22258.0
+     32000.0       32126.0       32252.0       32378.0
+     42000.0       42166.0       42332.0       42498.0
+
+Matrix c3
+     12000.0       12046.0       12092.0       12138.0
+     22000.0       22086.0       22172.0       22258.0
+     32000.0       32126.0       32252.0       32378.0
+     42000.0       42166.0       42332.0       42498.0
+
+Matrix compare passed
+
+Running benchmark function MatrixMul4x4F32_bm() - please wait
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+
+Benchmark times save to file @Ch11_04_MatrixMul4x4F32_bm_runnervm97w80_2026-12-12_17-37-09.csv
+
+----------------------------------------
+finished: 2026-12-12T17:37:09Z
+elapsed : 56248 ms

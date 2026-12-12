@@ -1,0 +1,39 @@
+========================================
+example : Ch04_07
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter04\Ch04_07
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch04_07.log
+========================================
+
+----- Results for Ch04_07 -----
+  i:     0  y:   728  x:  -411
+  i:     1  y:   141  x:  -637
+  i:     2  y:  -880  x:    61
+  i:     3  y:   485  x:   689
+  i:     4  y:   892  x:  -617
+  i:     5  y:  -918  x:   778
+  i:     6  y:  -285  x:  -865
+  i:     7  y:   720  x:   614
+  i:     8  y:  -922  x:   574
+  i:     9  y:   260  x:  -180
+  i:    10  y:   151  x:   313
+  i:    11  y:  -561  x:  -794
+  i:    12  y:   275  x:   275
+  i:    13  y:  -794  x:  -561
+  i:    14  y:   313  x:   151
+  i:    15  y:  -180  x:   260
+  i:    16  y:   574  x:  -922
+  i:    17  y:   614  x:   720
+  i:    18  y:  -865  x:  -285
+  i:    19  y:   778  x:  -918
+  i:    20  y:  -617  x:   892
+  i:    21  y:   689  x:   485
+  i:    22  y:    61  x:  -880
+  i:    23  y:  -637  x:   141
+  i:    24  y:  -411  x:   728
+
+----------------------------------------
+finished: 2026-12-12T17:35:48Z
+elapsed : 2 ms

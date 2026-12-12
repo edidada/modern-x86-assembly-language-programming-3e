@@ -1,0 +1,21 @@
+========================================
+example : Ch10_03
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter10\Ch10_03
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch10_03.log
+========================================
+----- Results for Ch10_03 -----
+num_pixels (test case): 8388639
+cd0.m_NumClippedPixels: 654924
+cd1.m_NumClippedPixels: 654924
+
+Compare checks passed
+
+Running benchmark function ClipPixels_bm() - please wait
+Benchmark times save to file @Ch10_03_ClipPixels_bm_runnervm97w80_2026-12-12_17-36-13.csv
+
+----------------------------------------
+finished: 2026-12-12T17:36:13Z
+elapsed : 25213 ms

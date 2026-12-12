@@ -1,0 +1,44 @@
+========================================
+example : Ch10_06
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter10\Ch10_06
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch10_06.log
+========================================
+----- Results for Ch10_06 -----
+Histograms are identical
+Histograms saved to file @Ch10_06_Histograms_runnervm97w80.csv
+
+Running benchmark function BuildHistogram_bm() - please wait
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+
+Benchmark times save to file @Ch10_06_BuildHistogram_bm_runnervm97w80_2026-12-12_17-36-26.csv
+
+----------------------------------------
+finished: 2026-12-12T17:36:26Z
+elapsed : 38171 ms

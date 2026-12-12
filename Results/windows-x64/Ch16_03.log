@@ -1,0 +1,25 @@
+========================================
+example : Ch16_03
+started : 2026-12-12T17:38:44Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter16\Ch16_03
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch16_03.log
+========================================
+----- Results for Ch16_03 -----
+
+Loading source image #0: ../../Data/TestImageD0.png
+Loading source image #1: ../../Data/TestImageD1.png
+Number of pixels: 24000000
+Saving destination image #0: @Ch16_03_AbsImage0_runnervm97w80.png
+Saving destination image #1: @Ch16_03_AbsImage1_runnervm97w80.png
+Saving destination image #2: @Ch16_03_AbsImage2_runnervm97w80.png
+Destination image compare test passed
+
+Running benchmark function AbsImage_bm() - please wait
+
+Benchmark times saved to file @Ch16_03_AbsImage_bm_runnervm97w80_2026-12-12_17-39-30.csv
+
+----------------------------------------
+finished: 2026-12-12T17:39:30Z
+elapsed : 45678 ms

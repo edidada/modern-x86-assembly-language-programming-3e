@@ -1,0 +1,25 @@
+========================================
+example : Ch08_04
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter08\Ch08_04
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch08_04.log
+========================================
+----- Results for Ch08_04 -----
+
+SllU16_avx() results (count = 8):
+a:     1234    FFB0    00CC    8080   |    00FF    AAAA    0F0F    0101
+c:     3400    B000    CC00    8000   |    FF00    AA00    0F00    0100
+
+SrlU16_avx() results (count = 4):
+a:     1234    FFB0    00CC    8080   |    00FF    AAAA    0F0F    0101
+c:     0123    0FFB    000C    0808   |    000F    0AAA    00F0    0010
+
+SraU16_avx() results(count = 4):
+a:     1234    FFB0    00CC    8080   |    00FF    AAAA    0F0F    0101
+c:     0123    FFFB    000C    F808   |    000F    FAAA    00F0    0010
+
+----------------------------------------
+finished: 2026-12-12T17:35:48Z
+elapsed : 2 ms

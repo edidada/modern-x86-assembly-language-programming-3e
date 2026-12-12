@@ -1,0 +1,31 @@
+========================================
+example : Ch05_01
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter05\Ch05_01
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch05_01.log
+========================================
+----- Results for Ch05_01 -----
+
+--- ConvertFtoC_avx() results ---
+  i: 0  f:  -459.6700  c:  -273.1500
+  i: 1  f:   -40.0000  c:   -40.0000
+  i: 2  f:     0.0000  c:   -17.7778
+  i: 3  f:    32.0000  c:     0.0000
+  i: 4  f:    72.0000  c:    22.2222
+  i: 5  f:    98.6000  c:    37.0000
+  i: 6  f:   212.0000  c:   100.0000
+
+--- ConvertCtoF_avx() results ---
+  i: 0  c:  -273.1500  f:  -459.6700
+  i: 1  c:   -40.0000  f:   -40.0000
+  i: 2  c:   -17.7778  f:     0.0000
+  i: 3  c:     0.0000  f:    32.0000
+  i: 4  c:    25.0000  f:    77.0000
+  i: 5  c:    37.0000  f:    98.6000
+  i: 6  c:   100.0000  f:   212.0000
+
+----------------------------------------
+finished: 2026-12-12T17:35:48Z
+elapsed : 3 ms

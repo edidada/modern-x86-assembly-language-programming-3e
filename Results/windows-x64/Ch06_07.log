@@ -1,0 +1,37 @@
+========================================
+example : Ch06_07
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter06\Ch06_07
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch06_07.log
+========================================
+----- Results for Ch06_07 -----
+height:  150.0 (cm)  weight:   50.0 (kg)
+C++ | bas1:  1.4325 bas2:  1.4608 bsa3:  1.4434 bsa_mean:  1.4456 (sq. m)
+ASM | bsa1:  1.4325 bsa2:  1.4608 bsa3:  1.4434 bsa_mean:  1.4456 (sq. m)
+
+height:  160.0 (cm)  weight:   60.0 (kg)
+C++ | bas1:  1.6221 bas2:  1.6489 bsa3:  1.6330 bsa_mean:  1.6346 (sq. m)
+ASM | bsa1:  1.6221 bsa2:  1.6489 bsa3:  1.6330 bsa_mean:  1.6346 (sq. m)
+
+height:  170.0 (cm)  weight:   70.0 (kg)
+C++ | bas1:  1.8097 bas2:  1.8313 bsa3:  1.8181 bsa_mean:  1.8197 (sq. m)
+ASM | bsa1:  1.8097 bsa2:  1.8313 bsa3:  1.8181 bsa_mean:  1.8197 (sq. m)
+
+height:  180.0 (cm)  weight:   80.0 (kg)
+C++ | bas1:  1.9964 bas2:  2.0095 bsa3:  2.0000 bsa_mean:  2.0020 (sq. m)
+ASM | bsa1:  1.9964 bsa2:  2.0095 bsa3:  2.0000 bsa_mean:  2.0020 (sq. m)
+
+height:  190.0 (cm)  weight:   90.0 (kg)
+C++ | bas1:  2.1828 bas2:  2.1844 bsa3:  2.1794 bsa_mean:  2.1822 (sq. m)
+ASM | bsa1:  2.1828 bsa2:  2.1844 bsa3:  2.1794 bsa_mean:  2.1822 (sq. m)
+
+height:  200.0 (cm)  weight:  100.0 (kg)
+C++ | bas1:  2.3693 bas2:  2.3566 bsa3:  2.3570 bsa_mean:  2.3610 (sq. m)
+ASM | bsa1:  2.3693 bsa2:  2.3566 bsa3:  2.3570 bsa_mean:  2.3610 (sq. m)
+
+
+----------------------------------------
+finished: 2026-12-12T17:35:48Z
+elapsed : 2 ms

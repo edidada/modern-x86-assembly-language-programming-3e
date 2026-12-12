@@ -1,0 +1,22 @@
+========================================
+example : Ch10_04
+started : 2026-12-12T17:35:48Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter10\Ch10_04
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch10_04.log
+========================================
+----- Results for Ch10_04 -----
+Converting RGB image ../../Data/TestImageA.png
+im_h = 2592 pixels
+im_w = 1728 pixels
+Saving grayscale image #0 - @Ch10_04_TestImageA_gs0_runnervm97w80.png
+Saving grayscale image #1 - @Ch10_04_TestImageA_gs1_runnervm97w80.png
+Grayscale pixel buffer compare OK
+
+Running benchmark function ConvertRgbToGs_bm() - please wait
+Benchmark times save to file @Ch10_04_ConvertRgbToGs_bm_runnervm97w80_2026-12-12_17-36-08.csv
+
+----------------------------------------
+finished: 2026-12-12T17:36:08Z
+elapsed : 20413 ms

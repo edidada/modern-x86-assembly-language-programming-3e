@@ -1,0 +1,17 @@
+========================================
+example : Ch16_01
+started : 2026-12-12T17:38:44Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter16\Ch16_01
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch16_01.log
+========================================
+----- Results for Ch16_01 -----
+
+max_leaf:         13
+Processor vendor: AuthenticAMD
+Processor brand:  AMD EPYC 7763 64-Core Processor                
+
+----------------------------------------
+finished: 2026-12-12T17:38:44Z
+elapsed : 1 ms

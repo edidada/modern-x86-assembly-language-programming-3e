@@ -1,0 +1,19 @@
+========================================
+example : Ch12_05
+started : 2026-12-12T17:38:35Z
+platform: windows-x64
+backend : spdlog 1.14.1
+cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter12\Ch12_05
+log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e/Results/windows-x64\Ch12_05.log
+========================================
+----- Results for Ch12_05 -----
+
+Executing Convolve1D_Ks5_F32()
+Calculated results saved to file @Ch12_05_Convolve1D_Ks5_F32_Output_runnervm97w80.csv
+
+Running benchmark function Convolve1D_Ks5_F32_bm() - please wait
+Benchmark times saved to file @Ch12_05_Convolve1D_Ks5_F32_bm_runnervm97w80_2026-12-12_17-38-44.csv
+
+----------------------------------------
+finished: 2026-12-12T17:38:44Z
+elapsed : 8938 ms
