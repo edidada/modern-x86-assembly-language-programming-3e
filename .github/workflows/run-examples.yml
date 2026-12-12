@@ -143,15 +143,20 @@ jobs:
         shell: bash
         run: |
           dir="Results/${{ matrix.label }}"
+          run_gas=$(grep -cE '^ +Start +[0-9]+: .*_gas$' "$dir/ctest.log" || true)
           gas_logs=$(find "$dir" -name '*_gas.log' | wc -l)
-          echo "GAS variant logs: $gas_logs"
-          test "$gas_logs" -gt 0 || { echo "::error::no *_gas logs were produced"; exit 1; }
+          echo "GAS tests started: $run_gas, GAS logs: $gas_logs"
+          test "$run_gas" -gt 0 || { echo "::error::ctest did not run any *_gas test"; exit 1; }
+          test "$gas_logs" -eq "$run_gas" || {
+            echo "::error::$gas_logs GAS logs for $run_gas GAS tests (stale files or a crash before logging)"
+            exit 1
+          }
           if grep -qE '\*\*\*Failed|The following tests FAILED' "$dir/ctest.log"; then
             echo "::error::ctest reported a failing test"
             grep -E '\*\*\*Failed|The following tests FAILED' "$dir/ctest.log"
             exit 1
           fi
-          echo "### ${{ matrix.label }} GAS variants: $gas_logs logs" >> "$GITHUB_STEP_SUMMARY"
+          echo "### ${{ matrix.label }} GAS variants: $gas_logs/${run_gas} logs" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Report collected logs
         if: always()
@@ -200,6 +205,14 @@ jobs:
     steps:
       - name: Check out source
         uses: actions/checkout@v7
+
+      - name: Drop the previous result tree
+        # The checkout still holds the logs committed by the previous run;
+        # removing them first makes the download the single source of truth,
+        # so logs of examples that no longer run (AVX-512 skipped, renamed or
+        # removed examples) disappear instead of lingering forever.
+        shell: bash
+        run: rm -rf Results
 
       - name: Collect artifacts
         uses: actions/download-artifact@v4
