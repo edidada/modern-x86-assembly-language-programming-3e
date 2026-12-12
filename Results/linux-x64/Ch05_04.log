@@ -1,0 +1,32 @@
+========================================
+example : Ch05_04
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter05/Ch05_04
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch05_04.log
+========================================
+
+----- Results for Ch05_04 -----
+a = 120.0, b = 130.0
+UO=false  LT=true   LE=true   EQ=false  NE=true   GT=false  GE=false  
+
+a = 250.0, b = 240.0
+UO=false  LT=false  LE=false  EQ=false  NE=true   GT=true   GE=true   
+
+a = 300.0, b = 300.0
+UO=false  LT=false  LE=true   EQ=true   NE=false  GT=false  GE=true   
+
+a = -18.0, b = 32.0
+UO=false  LT=true   LE=true   EQ=false  NE=true   GT=false  GE=false  
+
+a = -81.0, b = -100.0
+UO=false  LT=false  LE=false  EQ=false  NE=true   GT=true   GE=true   
+
+a = 42.0, b = nan
+UO=true   LT=false  LE=false  EQ=false  NE=false  GT=false  GE=false  
+
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

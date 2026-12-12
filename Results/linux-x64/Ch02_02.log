@@ -1,0 +1,20 @@
+========================================
+example : Ch02_02
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter02/Ch02_02
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch02_02.log
+========================================
+----- Results for Ch02_02 -----
+a =  0xffffffff
+b =  0x12345678
+c =  0x87654321
+d =  0x55555555
+r1 = 0x3ddffdd3
+r2 = 0x3ddffdd3
+
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

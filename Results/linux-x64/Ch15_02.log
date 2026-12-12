@@ -1,0 +1,23 @@
+========================================
+example : Ch15_02
+started : 2026-12-12T19:08:57Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter15/Ch15_02
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch15_02.log
+========================================
+----- Results for Ch15_02 -----
+Executing Convolve1D_F64()
+Calculated results saved to file @Ch15_02_Convolve1D_F64_Output_ip-10-0-137-70.csv
+
+Running benchmark function Convolve1D_F64_bm() - please wait
+Benchmark times saved to file @Ch15_02_Convolve1D_F64_bm_ip-10-0-137-70_2026-12-12_19-09-09.csv
+
+----------------------------------------
+finished: 2026-12-12T19:09:09Z
+elapsed : 13779 ms
+Benchmark times saved to file @Ch15_02_Convolve1D_F64_bm_ip-10-0-137-70_2026-12-12_19-09-10.csv
+
+----------------------------------------
+finished: 2026-12-12T19:09:10Z
+elapsed : 13616 ms

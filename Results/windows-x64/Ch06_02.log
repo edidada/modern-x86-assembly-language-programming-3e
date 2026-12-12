@@ -1,6 +1,6 @@
 ========================================
 example : Ch06_02
-started : 2026-12-12T17:35:48Z
+started : 2026-12-12T18:59:52Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter06\Ch06_02
@@ -18,5 +18,5 @@ sum_a =      18   sum_b =      22
 prod_a =  10080   prod_b = -30240
 
 ----------------------------------------
-finished: 2026-12-12T17:35:48Z
-elapsed : 2 ms
+finished: 2026-12-12T18:59:52Z
+elapsed : 1 ms

@@ -1,0 +1,30 @@
+========================================
+example : Ch02_04
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter02/Ch02_04
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch02_04.log
+========================================
+----- Results for Ch02_04 -----
+
+Results for AddSubI64a_a()
+a =  10
+b =  40
+c =  9
+d =  6
+r1 = 42
+r2 = 42
+
+Results for AddSubI64b_a()
+a =  10
+b =  -400000000000
+c =  9
+d =  6
+r1 = -387654321105
+r2 = -387654321105
+
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

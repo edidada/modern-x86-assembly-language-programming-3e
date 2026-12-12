@@ -1,0 +1,32 @@
+========================================
+example : Ch04_05
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter04/Ch04_05
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch04_05.log
+========================================
+----- Results for Ch04_05 (array size = 10000) -----
+
+Test using invalid array size (index = -1)
+  result1 = -1  result2 = -1
+
+Test using first element mismatch (index = 0)
+  result1 = 0  result2 = -1
+  compare test failed
+
+Test using middle element mismatch (index = 5000)
+  result1 = 5000  result2 = 10000
+  compare test failed
+
+Test using last element mismatch (index = 9999)
+  result1 = 9999  result2 = 10000
+  compare test failed
+
+Test with identical elements in each array (index = 10000)
+  result1 = 10000  result2 = 10000
+
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

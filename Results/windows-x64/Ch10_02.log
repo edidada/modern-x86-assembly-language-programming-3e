@@ -1,6 +1,6 @@
 ========================================
 example : Ch10_02
-started : 2026-12-12T17:35:48Z
+started : 2026-12-12T18:59:52Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter10\Ch10_02
@@ -53,5 +53,5 @@ c (12:13):                            -15233   |                          -19233
 c (14:15):                            -23233   |                          -27233
 
 ----------------------------------------
-finished: 2026-12-12T17:35:48Z
+finished: 2026-12-12T18:59:52Z
 elapsed : 2 ms

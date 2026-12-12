@@ -1,0 +1,33 @@
+========================================
+example : Ch08_01
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter08/Ch08_01
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch08_01.log
+========================================
+----- Results for Ch08_01 -----
+
+AddI16_avx() results - Wraparound Addition
+a:        10     200      30  -32766   |      50      60   32000  -32000
+b:       100    -200   32760    -400   |     500    -600    1200    -950
+c1:      110       0  -32746   32370   |     550    -540  -32336   32586
+
+AddI16_avx() results - Saturated Addition
+a:        10     200      30  -32766   |      50      60   32000  -32000
+b:       100    -200   32760    -400   |     500    -600    1200    -950
+c2:      110       0   32767  -32768   |     550    -540   32767  -32768
+
+SubI16_avx() results - Wraparound Subtraction
+a:        10     200     -30  -32766   |      50      60   32000  -32000
+b:       100    -200   32760     400   |     500    -600    1200     950
+c1:      -90     400   32746   32370   |    -450     660   30800   32586
+
+SubI16_avx() results - Saturated Subtraction
+a:        10     200     -30  -32766   |      50      60   32000  -32000
+b:       100    -200   32760     400   |     500    -600    1200     950
+c2:      -90     400  -32768  -32768   |    -450     660   30800  -32768
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

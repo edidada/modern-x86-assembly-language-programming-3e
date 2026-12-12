@@ -1,0 +1,37 @@
+========================================
+example : Ch09_03
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter09/Ch09_03
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch09_03.log
+========================================
+----- Results for Ch09_03 -----
+
+CvtOp::I32_F32 results:
+a:               10            -500   |             600           -1024
+b:        10.000000     -500.000000   |      600.000000    -1024.000000
+
+CvtOp::F32_I32 results:
+a:         0.333333        0.666667   |       -0.666667       -1.333333
+b:                0               1   |              -1              -1
+
+CvtOp::F32_F64 results:
+a:         0.142857        0.222222   |        0.000000        0.000000
+b:                   0.142857149243   |                  0.222222223878
+
+CvtOp::I32_F64 results:
+a:               10             -20   |               0               0
+b:                  10.000000000000   |                -20.000000000000
+
+CvtOp::F64_I32 results:
+a:                   3.141592653590   |                  2.718281828459
+b:                3               3   |               0               0
+
+CvtOp::F64_F32 results:
+a:                   1.414213562373   |                  0.707106781187
+b:         1.414214        0.707107   |        0.000000        0.000000
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

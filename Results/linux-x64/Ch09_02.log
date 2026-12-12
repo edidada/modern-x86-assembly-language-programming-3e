@@ -1,0 +1,59 @@
+========================================
+example : Ch09_02
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter09/Ch09_02
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch09_02.log
+========================================
+----- Results for Ch09_02 -----
+
+PackedCompareF32_avx() results:
+a lo:            2.000000        7.000000   |       -6.000000        3.000000
+b lo:            1.000000       12.000000   |       -6.000000        8.000000
+EQ               00000000        00000000   |        FFFFFFFF        00000000
+NE               FFFFFFFF        FFFFFFFF   |        00000000        FFFFFFFF
+LT               00000000        FFFFFFFF   |        00000000        FFFFFFFF
+LE               00000000        FFFFFFFF   |        FFFFFFFF        FFFFFFFF
+GT               FFFFFFFF        00000000   |        00000000        00000000
+GE               FFFFFFFF        00000000   |        FFFFFFFF        00000000
+ORDERED          FFFFFFFF        FFFFFFFF   |        FFFFFFFF        FFFFFFFF
+UNORDERED        00000000        00000000   |        00000000        00000000
+
+a hi:          -16.000000        3.500000   |        3.141593        1.414214
+b hi:          -36.000000        3.500000   |       -6.000000             nan
+EQ               00000000        FFFFFFFF   |        00000000        00000000
+NE               FFFFFFFF        00000000   |        FFFFFFFF        00000000
+LT               00000000        00000000   |        00000000        00000000
+LE               00000000        FFFFFFFF   |        00000000        00000000
+GT               FFFFFFFF        00000000   |        FFFFFFFF        00000000
+GE               FFFFFFFF        FFFFFFFF   |        FFFFFFFF        00000000
+ORDERED          FFFFFFFF        FFFFFFFF   |        FFFFFFFF        00000000
+UNORDERED        00000000        00000000   |        00000000        FFFFFFFF
+
+PackedCompareF64_avx() results:
+a lo:                      2.000000000000   |                  3.141592653590
+b lo:                      2.718281828459   |                 -0.318309886184
+EQ                       0000000000000000   |                0000000000000000
+NE                       FFFFFFFFFFFFFFFF   |                FFFFFFFFFFFFFFFF
+LT                       FFFFFFFFFFFFFFFF   |                0000000000000000
+LE                       FFFFFFFFFFFFFFFF   |                0000000000000000
+GT                       0000000000000000   |                FFFFFFFFFFFFFFFF
+GE                       0000000000000000   |                FFFFFFFFFFFFFFFF
+ORDERED                  FFFFFFFFFFFFFFFF   |                FFFFFFFFFFFFFFFF
+UNORDERED                0000000000000000   |                0000000000000000
+
+a hi:                     12.000000000000   |                             nan
+b hi:                     42.000000000000   |                  1.414213562373
+EQ                       0000000000000000   |                0000000000000000
+NE                       FFFFFFFFFFFFFFFF   |                0000000000000000
+LT                       FFFFFFFFFFFFFFFF   |                0000000000000000
+LE                       FFFFFFFFFFFFFFFF   |                0000000000000000
+GT                       0000000000000000   |                0000000000000000
+GE                       0000000000000000   |                0000000000000000
+ORDERED                  FFFFFFFFFFFFFFFF   |                0000000000000000
+UNORDERED                0000000000000000   |                FFFFFFFFFFFFFFFF
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

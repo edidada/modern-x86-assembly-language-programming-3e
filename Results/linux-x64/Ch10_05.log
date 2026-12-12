@@ -1,0 +1,24 @@
+========================================
+example : Ch10_05
+started : 2026-12-12T19:02:09Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter10/Ch10_05
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch10_05.log
+========================================
+----- Results for Ch10_05 -----
+num_pixels (test case): 1048595
+num_diff:               0
+Pixel buffer compare test passed
+
+Running benchmark function ConvertU8ToF32_bm() - please wait
+Benchmark times save to file @Ch10_05_ConvertU8ToF32_bm_ip-10-0-137-70_2026-12-12_19-02-18.csv
+
+----------------------------------------
+finished: 2026-12-12T19:02:18Z
+elapsed : 8895 ms
+Benchmark times save to file @Ch10_05_ConvertU8ToF32_bm_ip-10-0-137-70_2026-12-12_19-02-18.csv
+
+----------------------------------------
+finished: 2026-12-12T19:02:18Z
+elapsed : 9018 ms

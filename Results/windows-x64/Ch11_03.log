@@ -1,6 +1,6 @@
 ========================================
 example : Ch11_03
-started : 2026-12-12T17:36:11Z
+started : 2026-12-12T19:00:06Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter11\Ch11_03
@@ -53,8 +53,8 @@ Running benchmark function MatrixMulF64_bm() - please wait
 .
 
 Matrix compare passed
-Benchmark times save to file @Ch11_03_MatrixMulF64_bm_runnervm97w80_2026-12-12_17-38-15.csv
+Benchmark times save to file @Ch11_03_MatrixMulF64_bm_runnervm97w80_2026-12-12_19-01-25.csv
 
 ----------------------------------------
-finished: 2026-12-12T17:38:15Z
-elapsed : 123358 ms
+finished: 2026-12-12T19:01:25Z
+elapsed : 79158 ms

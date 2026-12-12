@@ -1,0 +1,51 @@
+========================================
+example : Ch11_07
+started : 2026-12-12T19:04:32Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter11/Ch11_07
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch11_07.log
+========================================
+----- Results for Ch11_07 -----
+Test case #0
+vec_b1:      304.0      564.0      824.0     1084.0
+vec_b2:      304.0      564.0      824.0     1084.0
+Test case #1
+vec_b1:      764.0     1424.0     2084.0     2744.0
+vec_b2:      764.0     1424.0     2084.0     2744.0
+Test case #2
+vec_b1:     1224.0     2284.0     3344.0     4404.0
+vec_b2:     1224.0     2284.0     3344.0     4404.0
+Test case #3
+vec_b1:     1684.0     3144.0     4604.0     6064.0
+vec_b2:     1684.0     3144.0     4604.0     6064.0
+Test case #4
+vec_b1:    13353.0    24713.0    36073.0    47433.0
+vec_b2:    13353.0    24713.0    36073.0    47433.0
+Test case #5
+vec_b1:    11943.0    22193.0    32443.0    42693.0
+vec_b2:    11943.0    22193.0    32443.0    42693.0
+Test case #6
+vec_b1:    11925.0    21725.0    31525.0    41325.0
+vec_b2:    11925.0    21725.0    31525.0    41325.0
+Test case #7
+vec_b1:    12315.0    23055.0    33795.0    44535.0
+vec_b2:    12315.0    23055.0    33795.0    44535.0
+Test case #8
+vec_b1:    11990.0    21970.0    31950.0    41930.0
+vec_b2:    11990.0    21970.0    31950.0    41930.0
+Test case #9
+vec_b1:    10929.0    20589.0    30249.0    39909.0
+vec_b2:    10929.0    20589.0    30249.0    39909.0
+
+Running benchmark function MatrixVecMulF64_bm() - please wait
+Benchmark times save to file @Ch11_07_MatrixVecMulF64_bm_ip-10-0-137-70_2026-12-12_19-05-39.csv
+
+----------------------------------------
+finished: 2026-12-12T19:05:39Z
+elapsed : 67271 ms
+Benchmark times save to file @Ch11_07_MatrixVecMulF64_bm_ip-10-0-137-70_2026-12-12_19-05-39.csv
+
+----------------------------------------
+finished: 2026-12-12T19:05:39Z
+elapsed : 67146 ms

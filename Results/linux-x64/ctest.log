@@ -1,0 +1,345 @@
+Test project /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/build
+        Start   1: Ch02_01
+        Start   2: Ch02_01_gas
+        Start   3: Ch02_02
+        Start   4: Ch02_02_gas
+  1/168 Test   #1: Ch02_01 ..........................   Passed    0.00 sec
+        Start   5: Ch02_03
+  2/168 Test   #3: Ch02_02 ..........................   Passed    0.00 sec
+        Start   6: Ch02_03_gas
+  3/168 Test   #4: Ch02_02_gas ......................   Passed    0.00 sec
+  4/168 Test   #2: Ch02_01_gas ......................   Passed    0.01 sec
+        Start   7: Ch02_04
+        Start   8: Ch02_04_gas
+  5/168 Test   #5: Ch02_03 ..........................   Passed    0.00 sec
+  6/168 Test   #6: Ch02_03_gas ......................   Passed    0.00 sec
+        Start   9: Ch02_05
+        Start  10: Ch02_05_gas
+  7/168 Test   #7: Ch02_04 ..........................   Passed    0.00 sec
+  8/168 Test   #8: Ch02_04_gas ......................   Passed    0.00 sec
+        Start  11: Ch03_01
+        Start  12: Ch03_01_gas
+  9/168 Test   #9: Ch02_05 ..........................   Passed    0.00 sec
+ 10/168 Test  #10: Ch02_05_gas ......................   Passed    0.00 sec
+        Start  13: Ch03_02
+        Start  14: Ch03_02_gas
+ 11/168 Test  #11: Ch03_01 ..........................   Passed    0.00 sec
+ 12/168 Test  #12: Ch03_01_gas ......................   Passed    0.00 sec
+        Start  15: Ch03_03
+        Start  16: Ch03_03_gas
+ 13/168 Test  #13: Ch03_02 ..........................   Passed    0.00 sec
+ 14/168 Test  #14: Ch03_02_gas ......................   Passed    0.00 sec
+        Start  17: Ch03_04
+        Start  18: Ch03_04_gas
+ 15/168 Test  #15: Ch03_03 ..........................   Passed    0.00 sec
+ 16/168 Test  #16: Ch03_03_gas ......................   Passed    0.00 sec
+        Start  19: Ch03_05
+        Start  20: Ch03_05_gas
+ 17/168 Test  #17: Ch03_04 ..........................   Passed    0.00 sec
+ 18/168 Test  #18: Ch03_04_gas ......................   Passed    0.00 sec
+        Start  21: Ch04_01
+        Start  22: Ch04_01_gas
+ 19/168 Test  #19: Ch03_05 ..........................   Passed    0.00 sec
+ 20/168 Test  #20: Ch03_05_gas ......................   Passed    0.00 sec
+        Start  23: Ch04_02
+        Start  24: Ch04_02_gas
+ 21/168 Test  #21: Ch04_01 ..........................   Passed    0.00 sec
+ 22/168 Test  #22: Ch04_01_gas ......................   Passed    0.00 sec
+        Start  25: Ch04_03
+        Start  26: Ch04_03_gas
+ 23/168 Test  #23: Ch04_02 ..........................   Passed    0.00 sec
+ 24/168 Test  #24: Ch04_02_gas ......................   Passed    0.00 sec
+        Start  27: Ch04_04
+        Start  28: Ch04_04_gas
+ 25/168 Test  #25: Ch04_03 ..........................   Passed    0.00 sec
+ 26/168 Test  #26: Ch04_03_gas ......................   Passed    0.00 sec
+        Start  29: Ch04_05
+        Start  30: Ch04_05_gas
+ 27/168 Test  #27: Ch04_04 ..........................   Passed    0.00 sec
+ 28/168 Test  #28: Ch04_04_gas ......................   Passed    0.00 sec
+        Start  31: Ch04_06
+        Start  32: Ch04_06_gas
+ 29/168 Test  #29: Ch04_05 ..........................   Passed    0.00 sec
+ 30/168 Test  #30: Ch04_05_gas ......................   Passed    0.00 sec
+        Start  33: Ch04_07
+        Start  34: Ch04_07_gas
+ 31/168 Test  #31: Ch04_06 ..........................   Passed    0.00 sec
+ 32/168 Test  #32: Ch04_06_gas ......................   Passed    0.00 sec
+        Start  35: Ch04_08
+        Start  36: Ch04_08_gas
+ 33/168 Test  #33: Ch04_07 ..........................   Passed    0.00 sec
+ 34/168 Test  #34: Ch04_07_gas ......................   Passed    0.00 sec
+        Start  37: Ch05_01
+        Start  38: Ch05_01_gas
+ 35/168 Test  #35: Ch04_08 ..........................   Passed    0.00 sec
+ 36/168 Test  #36: Ch04_08_gas ......................   Passed    0.00 sec
+        Start  39: Ch05_02
+        Start  40: Ch05_02_gas
+ 37/168 Test  #37: Ch05_01 ..........................   Passed    0.00 sec
+ 38/168 Test  #38: Ch05_01_gas ......................   Passed    0.00 sec
+        Start  41: Ch05_03
+        Start  42: Ch05_03_gas
+ 39/168 Test  #39: Ch05_02 ..........................   Passed    0.00 sec
+ 40/168 Test  #40: Ch05_02_gas ......................   Passed    0.00 sec
+        Start  43: Ch05_04
+        Start  44: Ch05_04_gas
+ 41/168 Test  #41: Ch05_03 ..........................   Passed    0.00 sec
+ 42/168 Test  #42: Ch05_03_gas ......................   Passed    0.00 sec
+        Start  45: Ch05_05
+        Start  46: Ch05_05_gas
+ 43/168 Test  #43: Ch05_04 ..........................   Passed    0.00 sec
+ 44/168 Test  #44: Ch05_04_gas ......................   Passed    0.00 sec
+        Start  47: Ch05_06
+        Start  48: Ch05_06_gas
+ 45/168 Test  #45: Ch05_05 ..........................   Passed    0.00 sec
+ 46/168 Test  #46: Ch05_05_gas ......................   Passed    0.00 sec
+        Start  49: Ch05_07
+        Start  50: Ch05_07_gas
+ 47/168 Test  #47: Ch05_06 ..........................   Passed    0.00 sec
+ 48/168 Test  #48: Ch05_06_gas ......................   Passed    0.00 sec
+        Start  51: Ch06_05
+        Start  52: Ch06_05_gas
+ 49/168 Test  #49: Ch05_07 ..........................   Passed    0.00 sec
+ 50/168 Test  #50: Ch05_07_gas ......................   Passed    0.00 sec
+        Start  53: Ch06_06
+        Start  54: Ch06_06_gas
+ 51/168 Test  #51: Ch06_05 ..........................   Passed    0.00 sec
+ 52/168 Test  #52: Ch06_05_gas ......................   Passed    0.00 sec
+        Start  55: Ch06_07
+        Start  56: Ch06_07_gas
+ 53/168 Test  #53: Ch06_06 ..........................   Passed    0.00 sec
+ 54/168 Test  #54: Ch06_06_gas ......................   Passed    0.00 sec
+        Start  57: Ch07_01
+        Start  58: Ch07_01_gas
+ 55/168 Test  #55: Ch06_07 ..........................   Passed    0.00 sec
+ 56/168 Test  #56: Ch06_07_gas ......................   Passed    0.00 sec
+        Start  59: Ch08_01
+        Start  60: Ch08_01_gas
+ 57/168 Test  #57: Ch07_01 ..........................   Passed    0.00 sec
+ 58/168 Test  #58: Ch07_01_gas ......................   Passed    0.00 sec
+        Start  61: Ch08_02
+        Start  62: Ch08_02_gas
+ 59/168 Test  #59: Ch08_01 ..........................   Passed    0.00 sec
+ 60/168 Test  #60: Ch08_01_gas ......................   Passed    0.00 sec
+        Start  63: Ch08_03
+        Start  64: Ch08_03_gas
+ 61/168 Test  #61: Ch08_02 ..........................   Passed    0.00 sec
+ 62/168 Test  #62: Ch08_02_gas ......................   Passed    0.00 sec
+        Start  65: Ch08_04
+        Start  66: Ch08_04_gas
+ 63/168 Test  #63: Ch08_03 ..........................   Passed    0.00 sec
+ 64/168 Test  #64: Ch08_03_gas ......................   Passed    0.00 sec
+        Start  67: Ch08_05
+        Start  68: Ch08_05_gas
+ 65/168 Test  #65: Ch08_04 ..........................   Passed    0.00 sec
+ 66/168 Test  #66: Ch08_04_gas ......................   Passed    0.00 sec
+        Start  69: Ch08_06
+        Start  70: Ch08_06_gas
+ 67/168 Test  #69: Ch08_06 ..........................   Passed    0.00 sec
+        Start  71: Ch09_01
+ 68/168 Test  #70: Ch08_06_gas ......................   Passed    0.00 sec
+        Start  72: Ch09_01_gas
+ 69/168 Test  #71: Ch09_01 ..........................   Passed    0.00 sec
+        Start  73: Ch09_02
+ 70/168 Test  #72: Ch09_01_gas ......................   Passed    0.00 sec
+        Start  74: Ch09_02_gas
+ 71/168 Test  #73: Ch09_02 ..........................   Passed    0.00 sec
+        Start  75: Ch09_03
+ 72/168 Test  #74: Ch09_02_gas ......................   Passed    0.00 sec
+        Start  76: Ch09_03_gas
+ 73/168 Test  #75: Ch09_03 ..........................   Passed    0.00 sec
+        Start  77: Ch09_04
+ 74/168 Test  #76: Ch09_03_gas ......................   Passed    0.00 sec
+        Start  78: Ch09_04_gas
+ 75/168 Test  #77: Ch09_04 ..........................   Passed    0.00 sec
+        Start  79: Ch09_05
+ 76/168 Test  #78: Ch09_04_gas ......................   Passed    0.00 sec
+        Start  80: Ch09_05_gas
+ 77/168 Test  #79: Ch09_05 ..........................   Passed    0.00 sec
+        Start  81: Ch09_06
+ 78/168 Test  #80: Ch09_05_gas ......................   Passed    0.00 sec
+        Start  82: Ch09_06_gas
+ 79/168 Test  #81: Ch09_06 ..........................   Passed    0.00 sec
+        Start  83: Ch10_01
+ 80/168 Test  #82: Ch09_06_gas ......................   Passed    0.00 sec
+        Start  84: Ch10_01_gas
+ 81/168 Test  #83: Ch10_01 ..........................   Passed    0.01 sec
+ 82/168 Test  #84: Ch10_01_gas ......................   Passed    0.00 sec
+        Start  85: Ch10_02
+        Start  86: Ch10_02_gas
+ 83/168 Test  #85: Ch10_02 ..........................   Passed    0.00 sec
+        Start  87: Ch10_03
+ 84/168 Test  #86: Ch10_02_gas ......................   Passed    0.00 sec
+        Start  88: Ch10_03_gas
+ 85/168 Test  #67: Ch08_05 ..........................   Passed    0.03 sec
+        Start  89: Ch10_04
+ 86/168 Test  #68: Ch08_05_gas ......................   Passed    0.04 sec
+        Start  90: Ch10_04_gas
+ 87/168 Test  #90: Ch10_04_gas ......................   Passed    6.20 sec
+        Start  91: Ch10_05
+ 88/168 Test  #89: Ch10_04 ..........................   Passed    6.50 sec
+        Start  92: Ch10_05_gas
+ 89/168 Test  #88: Ch10_03_gas ......................   Passed   13.02 sec
+        Start  93: Ch10_06
+ 90/168 Test  #87: Ch10_03 ..........................   Passed   13.20 sec
+        Start  94: Ch10_06_gas
+ 91/168 Test  #91: Ch10_05 ..........................   Passed    8.90 sec
+        Start  95: Ch11_01
+ 92/168 Test  #92: Ch10_05_gas ......................   Passed    9.02 sec
+        Start  96: Ch11_01_gas
+ 93/168 Test  #95: Ch11_01 ..........................   Passed   16.50 sec
+        Start  97: Ch11_02
+ 94/168 Test  #96: Ch11_01_gas ......................   Passed   16.44 sec
+        Start  98: Ch11_02_gas
+ 95/168 Test  #93: Ch10_06 ..........................   Passed   27.44 sec
+        Start  99: Ch11_03
+ 96/168 Test  #94: Ch10_06_gas ......................   Passed   27.33 sec
+        Start 100: Ch11_03_gas
+ 97/168 Test  #97: Ch11_02 ..........................   Passed   72.23 sec
+        Start 101: Ch11_04
+ 98/168 Test  #98: Ch11_02_gas ......................   Passed   72.14 sec
+        Start 102: Ch11_04_gas
+ 99/168 Test #100: Ch11_03_gas ......................   Passed   81.97 sec
+        Start 103: Ch11_05
+100/168 Test  #99: Ch11_03 ..........................   Passed   82.09 sec
+        Start 104: Ch11_05_gas
+101/168 Test #101: Ch11_04 ..........................   Passed   19.84 sec
+        Start 105: Ch11_06
+102/168 Test #102: Ch11_04_gas ......................   Passed   19.84 sec
+        Start 106: Ch11_06_gas
+103/168 Test #104: Ch11_05_gas ......................   Passed   26.13 sec
+        Start 107: Ch11_07
+104/168 Test #103: Ch11_05 ..........................   Passed   26.63 sec
+        Start 108: Ch11_07_gas
+105/168 Test #106: Ch11_06_gas ......................   Passed   49.13 sec
+        Start 109: Ch11_08
+106/168 Test #105: Ch11_06 ..........................   Passed   51.05 sec
+        Start 110: Ch11_08_gas
+107/168 Test #109: Ch11_08 ..........................   Passed   30.83 sec
+        Start 111: Ch12_01
+108/168 Test #110: Ch11_08_gas ......................   Passed   30.48 sec
+        Start 112: Ch12_01_gas
+109/168 Test #107: Ch11_07 ..........................   Passed   67.27 sec
+        Start 113: Ch12_02
+110/168 Test #108: Ch11_07_gas ......................   Passed   67.15 sec
+        Start 114: Ch12_02_gas
+111/168 Test #111: Ch12_01 ..........................   Passed   20.86 sec
+        Start 115: Ch12_03
+112/168 Test #112: Ch12_01_gas ......................   Passed   21.15 sec
+        Start 116: Ch12_03_gas
+113/168 Test #115: Ch12_03 ..........................   Passed   11.69 sec
+        Start 117: Ch12_04
+114/168 Test #116: Ch12_03_gas ......................   Passed   11.12 sec
+        Start 118: Ch12_04_gas
+115/168 Test #113: Ch12_02 ..........................   Passed   23.66 sec
+        Start 119: Ch12_05
+116/168 Test #114: Ch12_02_gas ......................   Passed   23.95 sec
+        Start 120: Ch12_05_gas
+117/168 Test #119: Ch12_05 ..........................   Passed    2.24 sec
+        Start 121: Ch12_06
+118/168 Test #120: Ch12_05_gas ......................   Passed    2.71 sec
+        Start 122: Ch12_06_gas
+119/168 Test #121: Ch12_06 ..........................   Passed    5.74 sec
+        Start 123: Ch13_01
+120/168 Test #123: Ch13_01 ..........................   Passed    0.00 sec
+        Start 124: Ch13_01_gas
+121/168 Test #124: Ch13_01_gas ......................   Passed    0.00 sec
+        Start 125: Ch13_02
+122/168 Test #125: Ch13_02 ..........................   Passed    0.00 sec
+        Start 126: Ch13_02_gas
+123/168 Test #126: Ch13_02_gas ......................   Passed    0.00 sec
+        Start 127: Ch13_03
+124/168 Test #127: Ch13_03 ..........................   Passed    0.04 sec
+        Start 128: Ch13_03_gas
+125/168 Test #128: Ch13_03_gas ......................   Passed    0.04 sec
+        Start 129: Ch13_04
+126/168 Test #117: Ch12_04 ..........................   Passed   11.44 sec
+        Start 130: Ch13_04_gas
+127/168 Test #118: Ch12_04_gas ......................   Passed   10.68 sec
+        Start 131: Ch13_05
+128/168 Test #122: Ch12_06_gas ......................   Passed    5.44 sec
+        Start 132: Ch13_05_gas
+129/168 Test #132: Ch13_05_gas ......................   Passed   24.33 sec
+        Start 133: Ch14_01
+130/168 Test #133: Ch14_01 ..........................   Passed    0.00 sec
+        Start 134: Ch14_01_gas
+131/168 Test #134: Ch14_01_gas ......................   Passed    0.00 sec
+        Start 135: Ch14_02
+132/168 Test #135: Ch14_02 ..........................   Passed    0.00 sec
+        Start 136: Ch14_02_gas
+133/168 Test #136: Ch14_02_gas ......................   Passed    0.00 sec
+        Start 137: Ch14_03
+134/168 Test #137: Ch14_03 ..........................   Passed    0.00 sec
+        Start 138: Ch14_03_gas
+135/168 Test #138: Ch14_03_gas ......................   Passed    0.00 sec
+        Start 139: Ch14_04
+136/168 Test #131: Ch13_05 ..........................   Passed   25.50 sec
+        Start 140: Ch14_04_gas
+137/168 Test #130: Ch13_04_gas ......................   Passed   35.96 sec
+        Start 141: Ch14_05
+138/168 Test #129: Ch13_04 ..........................   Passed   37.52 sec
+        Start 142: Ch14_05_gas
+139/168 Test #139: Ch14_04 ..........................   Passed   30.61 sec
+        Start 143: Ch14_06
+140/168 Test #140: Ch14_04_gas ......................   Passed   30.30 sec
+        Start 144: Ch14_06_gas
+141/168 Test #141: Ch14_05 ..........................   Passed   79.25 sec
+        Start 145: Ch14_07
+142/168 Test #142: Ch14_05_gas ......................   Passed   79.49 sec
+        Start 146: Ch14_07_gas
+143/168 Test #143: Ch14_06 ..........................   Passed   76.41 sec
+        Start 147: Ch14_08
+144/168 Test #144: Ch14_06_gas ......................   Passed   76.12 sec
+        Start 148: Ch14_08_gas
+145/168 Test #145: Ch14_07 ..........................   Passed   37.40 sec
+        Start 149: Ch15_01
+146/168 Test #146: Ch14_07_gas ......................   Passed   36.80 sec
+        Start 150: Ch15_01_gas
+147/168 Test #149: Ch15_01 ..........................   Passed   12.03 sec
+        Start 151: Ch15_02
+148/168 Test #150: Ch15_01_gas ......................   Passed   12.23 sec
+        Start 152: Ch15_02_gas
+149/168 Test #151: Ch15_02 ..........................   Passed   13.78 sec
+        Start 153: Ch15_03
+150/168 Test #152: Ch15_02_gas ......................   Passed   13.62 sec
+        Start 154: Ch15_03_gas
+151/168 Test #153: Ch15_03 ..........................   Passed    1.91 sec
+        Start 155: Ch15_04
+152/168 Test #154: Ch15_03_gas ......................   Passed    1.92 sec
+        Start 156: Ch15_04_gas
+153/168 Test #155: Ch15_04 ..........................   Passed    3.87 sec
+        Start 157: Ch16_01
+154/168 Test #157: Ch16_01 ..........................   Passed    0.00 sec
+        Start 158: Ch16_01_gas
+155/168 Test #158: Ch16_01_gas ......................   Passed    0.00 sec
+        Start 159: Ch16_02
+156/168 Test #159: Ch16_02 ..........................   Passed    0.00 sec
+        Start 160: Ch16_02_gas
+157/168 Test #160: Ch16_02_gas ......................   Passed    0.00 sec
+        Start 161: Ch16_03
+158/168 Test #156: Ch15_04_gas ......................   Passed    4.00 sec
+        Start 162: Ch16_03_gas
+159/168 Test #147: Ch14_08 ..........................   Passed   55.17 sec
+        Start 163: Ch16_04
+160/168 Test #148: Ch14_08_gas ......................   Passed   55.69 sec
+        Start 164: Ch16_04_gas
+161/168 Test #163: Ch16_04 ..........................   Passed   24.36 sec
+        Start 165: Ch16_05
+162/168 Test #164: Ch16_04_gas ......................   Passed   24.55 sec
+        Start 166: Ch16_05_gas
+163/168 Test #161: Ch16_03 ..........................   Passed   35.12 sec
+        Start 167: Ch17_01
+164/168 Test #167: Ch17_01 ..........................   Passed    0.00 sec
+        Start 168: Ch17_01_gas
+165/168 Test #168: Ch17_01_gas ......................   Passed    0.00 sec
+166/168 Test #162: Ch16_03_gas ......................   Passed   34.06 sec
+167/168 Test #165: Ch16_05 ..........................   Passed  207.25 sec
+168/168 Test #166: Ch16_05_gas ......................   Passed  206.29 sec
+
+100% tests passed out of 168
+
+Label Time Summary:
+avx2      = 1523.92 sec*proc (134 tests)
+avx512    = 744.03 sec*proc (34 tests)
+
+Total Test time (real) = 666.72 sec

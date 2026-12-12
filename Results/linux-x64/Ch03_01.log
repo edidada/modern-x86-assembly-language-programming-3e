@@ -1,0 +1,21 @@
+========================================
+example : Ch03_01
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter03/Ch03_01
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch03_01.log
+========================================
+----- Results for Ch03_01 ----
+
+Stack Example #1
+a = 2, b = -3, c = 8 d = 9, e = 3, f = -7 g = 5, h = -1000000
+result1 = -999983, result2 = -999983
+
+Stack Example #2
+a = 10, b = 20, c = 30 d = 40, e = 50, f = 60 g = 70, h = 80
+result1 = 4032000000000, result2 = 4032000000000
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

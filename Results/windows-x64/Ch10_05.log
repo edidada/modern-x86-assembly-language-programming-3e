@@ -1,6 +1,6 @@
 ========================================
 example : Ch10_05
-started : 2026-12-12T17:35:48Z
+started : 2026-12-12T18:59:52Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter10\Ch10_05
@@ -12,8 +12,8 @@ num_diff:               0
 Pixel buffer compare test passed
 
 Running benchmark function ConvertU8ToF32_bm() - please wait
-Benchmark times save to file @Ch10_05_ConvertU8ToF32_bm_runnervm97w80_2026-12-12_17-36-02.csv
+Benchmark times save to file @Ch10_05_ConvertU8ToF32_bm_runnervm97w80_2026-12-12_19-00-00.csv
 
 ----------------------------------------
-finished: 2026-12-12T17:36:02Z
-elapsed : 14479 ms
+finished: 2026-12-12T19:00:00Z
+elapsed : 7559 ms

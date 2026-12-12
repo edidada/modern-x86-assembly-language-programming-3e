@@ -1,0 +1,18 @@
+========================================
+example : Ch05_02
+started : 2026-12-12T19:02:03Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter05/Ch05_02
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch05_02.log
+========================================
+----- Results for Ch05_02 -----
+i: 0 r: 1.000 h: 1.000 vol1:    1.047 vol2:    1.047 sa1:    7.584 sa2:    7.584
+i: 1 r: 2.000 h: 3.500 vol1:   14.661 vol2:   14.661 sa1:   37.895 sa2:   37.895
+i: 2 r: 3.000 h: 4.000 vol1:   37.699 vol2:   37.699 sa1:   75.398 sa2:   75.398
+i: 3 r: 4.000 h: 6.500 vol1:  108.909 vol2:  108.909 sa1:  146.174 sa2:  146.174
+i: 4 r: 5.000 h: 8.000 vol1:  209.440 vol2:  209.440 sa1:  226.728 sa2:  226.728
+
+----------------------------------------
+finished: 2026-12-12T19:02:03Z
+elapsed : 0 ms

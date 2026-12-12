@@ -1,6 +1,6 @@
 ========================================
 example : Ch16_04
-started : 2026-12-12T17:38:53Z
+started : 2026-12-12T19:02:02Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter16\Ch16_04
@@ -106,8 +106,8 @@ Vector cross product #15
 
 Running benchmark function VecCrossProducts_bm() - please wait
 
-Benchmark times save to file @Ch16_04_VecCrossProducts_bm_runnervm97w80_2026-12-12_17-39-18.csv
+Benchmark times save to file @Ch16_04_VecCrossProducts_bm_runnervm97w80_2026-12-12_19-02-16.csv
 
 ----------------------------------------
-finished: 2026-12-12T17:39:18Z
-elapsed : 25292 ms
+finished: 2026-12-12T19:02:16Z
+elapsed : 14459 ms

@@ -1,0 +1,55 @@
+========================================
+example : Ch13_03
+started : 2026-12-12T19:06:11Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter13/Ch13_03
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch13_03.log
+========================================
+----- Results for Ch13_03 -----
+
+Test #1
+  num_pixels: 4194304
+  cmp_op:     EQ
+  cmp_val:    197
+  Pixel masks are identical
+  Number of non-zero mask pixels = 16371
+
+Test #2
+  num_pixels: 4194304
+  cmp_op:     NE
+  cmp_val:    222
+  Pixel masks are identical
+  Number of non-zero mask pixels = 4178047
+
+Test #3
+  num_pixels: 4194304
+  cmp_op:     LT
+  cmp_val:    43
+  Pixel masks are identical
+  Number of non-zero mask pixels = 703907
+
+Test #4
+  num_pixels: 4194304
+  cmp_op:     LE
+  cmp_val:    43
+  Pixel masks are identical
+  Number of non-zero mask pixels = 720312
+
+Test #5
+  num_pixels: 4194304
+  cmp_op:     GT
+  cmp_val:    129
+  Pixel masks are identical
+  Number of non-zero mask pixels = 2064045
+
+Test #6
+  num_pixels: 4194304
+  cmp_op:     GE
+  cmp_val:    222
+  Pixel masks are identical
+  Number of non-zero mask pixels = 557260
+
+----------------------------------------
+finished: 2026-12-12T19:06:11Z
+elapsed : 38 ms
