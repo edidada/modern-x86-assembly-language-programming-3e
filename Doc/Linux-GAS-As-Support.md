@@ -1,6 +1,6 @@
-# Linux 上用 GNU `as`（GAS）汇编：设计方案
+# Linux 上用 GNU `as`（GAS）汇编：方案与实施结果
 
-> 状态：**设计，尚未实施**。本次仅修订本文档，不改任何源码与构建脚本。评审结论：并行目标方案可行，先完成四类试点及自动验收，再进入全量转换。
+> 状态：**已实施**。顶层 `CMakeLists.txt` 已扩展 GAS 构建路径，87 个 `*_gas*.S` 源文件与 GAS 版 include 已生成；文末「实施结果」记录转换方法与校验数据。
 
 一句话结论：仓库里现有的 `.s` 是 **NASM 语法**，不能直接交给 GNU `as`。本方案选择**新增一套 AT&T 语法的汇编源文件（`.S`）**，并在顶层 `CMakeLists.txt` 里增加并行构建路径。AT&T 是本项目的设计选择，GAS 也支持 Intel 语法；使用 GAS 并不强制要求 AT&T 或 `.S` 扩展名。现有 `.cpp/.h/.asm/.s`、`makefile`、`.vcxproj` 全部保持原样。
 
@@ -202,3 +202,40 @@ ret
 - [GCC：输入文件扩展名](https://gcc.gnu.org/onlinedocs/gcc/Overall-Options.html)：`.s` 为汇编输入，`.S` 为需要预处理的汇编输入
 - [GAS：`.include` 指令](https://sourceware.org/binutils/docs/as/Include.html)：由汇编器处理，使用其 `-I` 搜索路径
 - [GCC：向汇编器传参](https://gcc.gnu.org/onlinedocs/gcc/Assembler-Options.html)：`-Wa,` 与 `-Xassembler`
+
+---
+
+## 8. 实施结果
+
+已按上文方案完成落地，产物如下：
+
+| 产物 | 数量 | 说明 |
+|---|---|---|
+| `ChNN_MM_gas.S`（含 `_gas2.S`） | 87 | 与 87 个 NASM `.s` 一一对应，AT&T 语法 |
+| `Include/ModX86Asm3eGAS.inc` | 1 | 非执行栈段（替代 NASM 的 `default rel` 头） |
+| `Include/cmpequ_fp_gas.inc`、`cmpequ_int_gas.inc` | 2 | 比较谓词常量的 `.equ` 版本 |
+| 顶层 `CMakeLists.txt` | +2 处 | Linux 侧启用 `ASM` 语言 + `X86ASM_BUILD_GAS` / `X86ASM_TEST_GAS` 选项 + 并行 `*_gas` 目标 |
+
+**转换方法**：用 `.workbuddy/tmp/nasm2gas.py` 将 NASM 源机械转换为 GAS AT&T。转换时展开 `%macro`（GAS 宏语法与参数前缀规则不同，展开更安全）、把 `struc` 成员转成 `.equ` 偏移、反转操作数顺序（`op dst,src` → `op src,dst`）、把 `[base+idx*scale+disp]` 转成 `disp(%base,%idx,scale)`，并推断整数指令的尺寸后缀。GAS 版 include 用 `#include`（`.S` 经 cpp 预处理），因此注释统一用 `//`。
+
+**校验方法**：由于本机 Windows 上 `wsl.exe` 被安全策略禁用，无法在 Linux ELF64 下运行程序，改用机器码等价校验作为质量控制：把 NASM 源用 `nasm -f win64` 编译、把 GAS 源经 cpp 预处理后交给 GNU `as`（COFF），再用 `.workbuddy/tmp/verify_semantic.py` 反汇编并规范化（消除 imm8/imm32、nop 填充、`cdqe`/`movslq`、符号显示等纯编码差异）后逐条比对。
+
+**校验结果**：
+
+```
+SEMANTIC OK=86 DIFF=0 ERR=1 TOTAL=87
+```
+
+- 86 个示例的 GAS 与 NASM 版本**指令序列语义完全等价**；
+- 1 个（`Ch06_07`）仅因 NASM 侧的 `..plt` 语法无法在 win64/COFF 下编译而无法比对，其 GAS 源本身可正常汇编；GAS 版里已把 `call pow wrt ..plt` 改写为 GAS 的 `call pow`。
+
+**仍需你在真实 Linux 上确认**（本机无法执行）：
+
+```bash
+cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build --parallel
+ctest --test-dir build --output-on-failure            # 全部示例
+ctest --test-dir build -LE avx512 --output-on-failure # CPU 不支持 AVX-512 时
+```
+
+验证 GAS 目标确实被构建（日志应出现 `Building CXX object ... Ch02_01_gas` 等），如需关闭 GAS 变体可加 `-DX86ASM_BUILD_GAS=OFF`。

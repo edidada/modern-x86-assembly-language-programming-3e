@@ -39,11 +39,15 @@ if(CMAKE_HOST_WIN32)
 else()
     set(X86ASM_ASM_LANGUAGE ASM_NASM)
     set(X86ASM_ASM_EXTENSION s)
+    # GNU as (GAS) sources are AT&T-syntax *.S files.  Enable CMake's ASM
+    # language alongside ASM_NASM so both assemblers can coexist on Linux.
+    # On Windows this variable stays undefined, so project() is unchanged.
+    list(APPEND X86ASM_EXTRA_ASM_LANGUAGES ASM)
 endif()
 
 project(ModX86Asm3e
     DESCRIPTION "Modern X86 Assembly Language Programming 3e examples"
-    LANGUAGES CXX ${X86ASM_ASM_LANGUAGE})
+    LANGUAGES CXX ${X86ASM_ASM_LANGUAGE} ${X86ASM_EXTRA_ASM_LANGUAGES})
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -59,7 +63,45 @@ if(NOT WIN32)
     find_package(PNG REQUIRED)
 endif()
 
+#-----------------------------------------------------------------------------
+# GNU as (GAS) variants: on Linux, examples that also ship an AT&T-syntax
+# *_gas.S source get a parallel <name>_gas executable built with GNU as.
+# The original NASM-based <name> targets and all Windows targets are
+# unaffected; setting either option OFF leaves the legacy build untouched.
+#-----------------------------------------------------------------------------
+if(NOT WIN32)
+    option(X86ASM_BUILD_GAS
+        "Build GNU as (AT&T) variants from *_gas.S sources" ON)
+    option(X86ASM_TEST_GAS
+        "Register CTest cases for the GNU as variants" ON)
+endif()
+
 set(X86ASM_INCLUDE_DIR ${CMAKE_CURRENT_SOURCE_DIR}/Include)
+
+#-----------------------------------------------------------------------------
+# File logging for the examples: Include/ModX86AsmLog.h tees std::cout and
+# std::cerr into a log file.  With this option on, the log is written through
+# spdlog (compiled once, linked into every example); with it off, the header
+# falls back to std::ofstream, which is also what the original Visual Studio
+# projects and Linux makefiles do because they have no spdlog include path.
+#-----------------------------------------------------------------------------
+option(X86ASM_LOG_WITH_SPDLOG
+    "Write the example logs through spdlog (fetches spdlog, needs network)" OFF)
+
+if(X86ASM_LOG_WITH_SPDLOG)
+    include(FetchContent)
+
+    set(SPDLOG_BUILD_EXAMPLE OFF CACHE BOOL "" FORCE)
+    set(SPDLOG_BUILD_TESTS OFF CACHE BOOL "" FORCE)
+    set(SPDLOG_BUILD_BENCH OFF CACHE BOOL "" FORCE)
+    set(SPDLOG_INSTALL OFF CACHE BOOL "" FORCE)
+
+    FetchContent_Declare(spdlog
+        GIT_REPOSITORY https://github.com/gabime/spdlog.git
+        GIT_TAG v1.14.1
+        GIT_SHALLOW TRUE)
+    FetchContent_MakeAvailable(spdlog)
+endif()
 
 if(WIN32)
     # MASM resolves "include <file>" through its include path; the shared
@@ -77,6 +119,7 @@ else()
 endif()
 
 set(example_count 0)
+set(gas_count 0)
 
 foreach(example_project_file ${example_project_files})
 
@@ -178,6 +221,13 @@ foreach(example_project_file ${example_project_files})
 
     target_link_libraries(${example_name} PRIVATE Threads::Threads)
 
+    # ModX86AsmLog.h uses spdlog when it is available and falls back to
+    # std::ofstream otherwise; linking the compiled spdlog keeps the header
+    # parse out of every example translation unit.
+    if(X86ASM_LOG_WITH_SPDLOG)
+        target_link_libraries(${example_name} PRIVATE spdlog::spdlog)
+    endif()
+
     # Extra link libraries recorded in the example makefile, e.g. -lpng
     if(NOT WIN32)
         file(STRINGS "${example_src_dir}/makefile" link_line REGEX "[-]o \\$\\(TARGET\\)")
@@ -210,8 +260,83 @@ foreach(example_project_file ${example_project_files})
         endif()
     endif()
 
+    #-------------------------------------------------------------------------
+    # GNU as (GAS) parallel target.  Built only on Linux, only when the
+    # example ships at least one *_gas.S file, and only when enabled.  It
+    # reuses the same C++ sources, include paths, ISA flags and link libraries
+    # as the NASM target above; nothing about the original target changes.
+    #-------------------------------------------------------------------------
+    if(NOT WIN32 AND X86ASM_BUILD_GAS)
+        # Match both ChNN_MM_gas.S and ChNN_MM_gas2.S (examples with two
+        # assembly units); all of them join the single *_gas executable.
+        file(GLOB example_gas_files ${example_src_dir}/*_gas*.S)
+        if(example_gas_files)
+            set(gas_target ${example_name}_gas)
+
+            # *.S is preprocessed by the C preprocessor (uppercase S), so
+            # #include "ModX86Asm3eGAS.inc" resolves through -I paths.
+            set_source_files_properties(${example_gas_files} PROPERTIES LANGUAGE ASM)
+
+            add_executable(${gas_target} ${example_cpp_files} ${example_gas_files})
+
+            set_target_properties(${gas_target} PROPERTIES
+                VS_DEBUGGER_WORKING_DIRECTORY ${example_src_dir})
+
+            target_include_directories(${gas_target} PRIVATE
+                ${example_src_dir}
+                ${X86ASM_INCLUDE_DIR})
+
+            foreach(arch_flag ${example_arch_flags})
+                target_compile_options(${gas_target} PRIVATE
+                    $<$<COMPILE_LANGUAGE:CXX>:${arch_flag}>)
+            endforeach()
+
+            foreach(cxx_flag -O3 -Wall -Wextra -g)
+                target_compile_options(${gas_target} PRIVATE
+                    $<$<COMPILE_LANGUAGE:CXX>:${cxx_flag}>)
+            endforeach()
+
+            if(example_arch_flags)
+                target_link_options(${gas_target} PRIVATE ${example_arch_flags})
+            endif()
+
+            target_link_libraries(${gas_target} PRIVATE Threads::Threads)
+
+            if(X86ASM_LOG_WITH_SPDLOG)
+                target_link_libraries(${gas_target} PRIVATE spdlog::spdlog)
+            endif()
+
+            # Extra link libraries recorded in the example makefile, e.g. -lpng
+            foreach(link_flag ${example_link_flags})
+                string(SUBSTRING "${link_flag}" 2 -1 gas_lib_name)
+                if(gas_lib_name STREQUAL "png")
+                    target_link_libraries(${gas_target} PRIVATE PNG::PNG)
+                else()
+                    target_link_libraries(${gas_target} PRIVATE ${gas_lib_name})
+                endif()
+            endforeach()
+
+            if(BUILD_TESTING AND X86ASM_TEST_GAS)
+                add_test(NAME ${gas_target} COMMAND ${gas_target})
+                set_tests_properties(${gas_target} PROPERTIES
+                    WORKING_DIRECTORY ${example_src_dir}
+                    TIMEOUT 600)
+                if(example_needs_avx512)
+                    set_tests_properties(${gas_target} PROPERTIES LABELS avx512)
+                else()
+                    set_tests_properties(${gas_target} PROPERTIES LABELS avx2)
+                endif()
+            endif()
+
+            math(EXPR gas_count "${gas_count} + 1")
+        endif()
+    endif()
+
     math(EXPR example_count "${example_count} + 1")
 
 endforeach()
 
 message(STATUS "ModX86Asm3e: configured ${example_count} examples for ${CMAKE_SYSTEM_NAME}")
+if(NOT WIN32)
+    message(STATUS "ModX86Asm3e: configured ${gas_count} GNU as (GAS) variants (X86ASM_BUILD_GAS=${X86ASM_BUILD_GAS})")
+endif()
