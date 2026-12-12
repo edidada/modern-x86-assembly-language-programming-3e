@@ -60,9 +60,21 @@ jobs:
         if: runner.os == 'Windows'
         run: cmake -S . -B build -A x64 -DX86ASM_LOG_WITH_SPDLOG=ON
 
+      - name: Add swap (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          # 172 targets (88 NASM + 84 GNU as) are compiled with -O3 and every
+          # translation unit pulls in spdlog headers; without swap the OOM
+          # killer takes down cc1plus part way through the build.
+          sudo fallocate -l 4G /swapfile
+          sudo chmod 600 /swapfile
+          sudo mkswap /swapfile
+          sudo swapon /swapfile
+          free -h
+
       - name: Build (Linux)
         if: runner.os == 'Linux'
-        run: cmake --build build --parallel
+        run: cmake --build build --parallel 2
 
       - name: Build (Windows)
         if: runner.os == 'Windows'
@@ -114,6 +126,21 @@ jobs:
           if ($env:AVX512 -ne "true") { $ctestArgs += @("-LE", "avx512") }
           & ctest @ctestArgs 2>&1 | Tee-Object -FilePath "$env:MODX86ASM_LOG_DIR\ctest.log"
           if ($LASTEXITCODE -ne 0) { throw "ctest failed with exit code $LASTEXITCODE" }
+
+      - name: Verify GNU as (GAS) variants ran (Linux)
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          dir="Results/${{ matrix.label }}"
+          gas_logs=$(find "$dir" -name '*_gas.log' | wc -l)
+          echo "GAS variant logs: $gas_logs"
+          test "$gas_logs" -gt 0 || { echo "::error::no *_gas logs were produced"; exit 1; }
+          if grep -qE '\*\*\*Failed|The following tests FAILED' "$dir/ctest.log"; then
+            echo "::error::ctest reported a failing test"
+            grep -E '\*\*\*Failed|The following tests FAILED' "$dir/ctest.log"
+            exit 1
+          fi
+          echo "### ${{ matrix.label }} GAS variants: $gas_logs logs" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Report collected logs
         if: always()
@@ -172,13 +199,28 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A Results
 
-          if git diff --cached --quiet; then
-            echo "logs unchanged, nothing to commit"
-            exit 0
-          fi
+          # Publish without rebasing: the previous run's commit touched the very
+          # same log files, so a rebase turns into add/add conflicts.  Moving
+          # the index to the newest remote commit and re-staging only Results
+          # keeps the commit a plain overwrite of the tracked log tree.
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF_NAME}"
+            git reset --mixed FETCH_HEAD
+            git add -A Results
 
-          git commit -m "logs: refresh example output ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+            if git diff --cached --quiet; then
+              echo "logs unchanged, nothing to commit"
+              exit 0
+            fi
+
+            git commit -m "logs: refresh example output ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            echo "push rejected, retrying (attempt ${attempt})"
+            sleep 5
+          done
+
+          echo "::error::could not publish the refreshed logs"
+          exit 1
