@@ -1,0 +1,30 @@
+========================================
+example : Ch04_04_gas
+started : 2026-12-12T19:25:53Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter04/Ch04_04
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch04_04_gas.log
+========================================
+----- Results for Ch04_04 -----
+
+Test string:
+azure, beige, black, blue, brown
+cyan, gold, gray, indigo, magenta
+maroon, orange, pink, purple, red
+teal, tan, violet, white, yellow
+
+Search char: a | Character counts: n1 = 10, n2 = 10
+Search char: e | Character counts: n1 = 12, n2 = 12
+Search char: i | Character counts: n1 = 6, n2 = 6
+Search char: m | Character counts: n1 = 2, n2 = 2
+Search char: o | Character counts: n1 = 8, n2 = 8
+Search char: r | Character counts: n1 = 7, n2 = 7
+Search char: t | Character counts: n1 = 5, n2 = 5
+Search char: v | Character counts: n1 = 1, n2 = 1
+Search char: w | Character counts: n1 = 3, n2 = 3
+Search char: X | Character counts: n1 = 0, n2 = 0
+
+----------------------------------------
+finished: 2026-12-12T19:25:53Z
+elapsed : 0 ms

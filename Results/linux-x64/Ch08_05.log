@@ -1,6 +1,6 @@
 ========================================
 example : Ch08_05
-started : 2026-12-12T19:02:03Z
+started : 2026-12-12T19:25:53Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter08/Ch08_05
@@ -15,15 +15,5 @@ CalcMinMaxU8_avx() results:
 rc1: 1  x_min2: 2  x_max2: 254
 
 ----------------------------------------
-finished: 2026-12-12T19:02:03Z
-elapsed : 32 ms
-
-CalcMinMaxU8_cpp() results:
-rc0: 1  x_min1: 2  x_max1: 254
-
-CalcMinMaxU8_avx() results:
-rc1: 1  x_min2: 2  x_max2: 254
-
-----------------------------------------
-finished: 2026-12-12T19:02:03Z
-elapsed : 34 ms
+finished: 2026-12-12T19:25:53Z
+elapsed : 51 ms

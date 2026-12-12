@@ -1,0 +1,28 @@
+========================================
+example : Ch08_03_gas
+started : 2026-12-12T19:25:53Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter08/Ch08_03
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch08_03_gas.log
+========================================
+----- Results for Ch08_03 -----
+
+AndU16_avx() results:
+a:     1234    ABDC    AA55    1111   |    FFFF    7F7F    9876    7F00
+b:     FF00    00FF    AAAA    5555   |    8000    7FFF    F0F0    0880
+c:     1200    00DC    AA00    1111   |    8000    7F7F    9070    0800
+
+OrU16_avx() results:
+a:     1234    ABDC    AA55    1111   |    FFFF    7F7F    9876    7F00
+b:     FF00    00FF    AAAA    5555   |    8000    7FFF    F0F0    0880
+c:     FF34    ABFF    AAFF    5555   |    FFFF    7FFF    F8F6    7F80
+
+XorU16_avx() results:
+a:     1234    ABDC    AA55    1111   |    FFFF    7F7F    9876    7F00
+b:     FF00    00FF    AAAA    5555   |    8000    7FFF    F0F0    0880
+c:     ED34    AB23    00FF    4444   |    7FFF    0080    6886    7780
+
+----------------------------------------
+finished: 2026-12-12T19:25:53Z
+elapsed : 0 ms

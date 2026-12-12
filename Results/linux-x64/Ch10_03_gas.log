@@ -1,0 +1,21 @@
+========================================
+example : Ch10_03_gas
+started : 2026-12-12T19:25:53Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter10/Ch10_03
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch10_03_gas.log
+========================================
+----- Results for Ch10_03 -----
+num_pixels (test case): 8388639
+cd0.m_NumClippedPixels: 654924
+cd1.m_NumClippedPixels: 654924
+
+Compare checks passed
+
+Running benchmark function ClipPixels_bm() - please wait
+Benchmark times save to file @Ch10_03_ClipPixels_bm_runnervm5g69j_2026-12-12_19-26-09.csv
+
+----------------------------------------
+finished: 2026-12-12T19:26:09Z
+elapsed : 16734 ms

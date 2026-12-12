@@ -1,6 +1,6 @@
 ========================================
 example : Ch12_02
-started : 2026-12-12T19:05:39Z
+started : 2026-12-12T19:30:27Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter12/Ch12_02
@@ -83,13 +83,8 @@ Test #3 - Mat4x4InvF64_avx2() - Matrix is singular
 ---------------------------------------------------------------------------
 
 Running benchmark function Mat4x4InvF64_bm() - please wait
-Benchmark times save to file @Ch12_02_Mat4x4InvF64_bm_ip-10-0-137-70_2026-12-12_19-06-03.csv
+Benchmark times save to file @Ch12_02_Mat4x4InvF64_bm_runnervm5g69j_2026-12-12_19-30-58.csv
 
 ----------------------------------------
-finished: 2026-12-12T19:06:03Z
-elapsed : 23659 ms
-Benchmark times save to file @Ch12_02_Mat4x4InvF64_bm_ip-10-0-137-70_2026-12-12_19-06-03.csv
-
-----------------------------------------
-finished: 2026-12-12T19:06:03Z
-elapsed : 23946 ms
+finished: 2026-12-12T19:30:58Z
+elapsed : 30657 ms

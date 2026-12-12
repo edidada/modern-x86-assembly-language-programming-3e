@@ -1,0 +1,37 @@
+========================================
+example : Ch03_04_gas
+started : 2026-12-12T19:25:53Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter03/Ch03_04
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch03_04_gas.log
+========================================
+----- Results for Ch03_04 -----
+
+------------- Example #1 -------------
+SignedMin1_a(   2,   15,    8) =    2
+SignedMin2_a(   2,   15,    8) =    2
+SignedMax1_a(   2,   15,    8) =   15
+SignedMax2_a(   2,   15,    8) =   15
+
+------------- Example #2 -------------
+SignedMin1_a(  -3,  -22,   28) =  -22
+SignedMin2_a(  -3,  -22,   28) =  -22
+SignedMax1_a(  -3,  -22,   28) =   28
+SignedMax2_a(  -3,  -22,   28) =   28
+
+------------- Example #3 -------------
+SignedMin1_a(  17,   37,  -11) =  -11
+SignedMin2_a(  17,   37,  -11) =  -11
+SignedMax1_a(  17,   37,  -11) =   37
+SignedMax2_a(  17,   37,  -11) =   37
+
+------------- Example #4 -------------
+SignedMin1_a( -47,  -16,   -9) =  -47
+SignedMin2_a( -47,  -16,   -9) =  -47
+SignedMax1_a( -47,  -16,   -9) =   -9
+SignedMax2_a( -47,  -16,   -9) =   -9
+
+----------------------------------------
+finished: 2026-12-12T19:25:53Z
+elapsed : 0 ms

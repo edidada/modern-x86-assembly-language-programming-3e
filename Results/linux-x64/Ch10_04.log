@@ -1,6 +1,6 @@
 ========================================
 example : Ch10_04
-started : 2026-12-12T19:02:03Z
+started : 2026-12-12T19:25:53Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter10/Ch10_04
@@ -10,27 +10,13 @@ log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x
 Converting RGB image ../../Data/TestImageA.png
 im_h = 2592 pixels
 im_w = 1728 pixels
------ Results for Ch10_04 -----
-Converting RGB image ../../Data/TestImageA.png
-im_h = 2592 pixels
-im_w = 1728 pixels
-Saving grayscale image #0 - @Ch10_04_TestImageA_gs0_ip-10-0-137-70.png
-Saving grayscale image #0 - @Ch10_04_TestImageA_gs0_ip-10-0-137-70.png
-Saving grayscale image #1 - @Ch10_04_TestImageA_gs1_ip-10-0-137-70.png
-Saving grayscale image #1 - @Ch10_04_TestImageA_gs1_ip-10-0-137-70.png
+Saving grayscale image #0 - @Ch10_04_TestImageA_gs0_runnervm5g69j.png
+Saving grayscale image #1 - @Ch10_04_TestImageA_gs1_runnervm5g69j.png
 Grayscale pixel buffer compare OK
 
 Running benchmark function ConvertRgbToGs_bm() - please wait
-Grayscale pixel buffer compare OK
-
-Running benchmark function ConvertRgbToGs_bm() - please wait
-Benchmark times save to file @Ch10_04_ConvertRgbToGs_bm_ip-10-0-137-70_2026-12-12_19-02-09.csv
+Benchmark times save to file @Ch10_04_ConvertRgbToGs_bm_runnervm5g69j_2026-12-12_19-26-01.csv
 
 ----------------------------------------
-finished: 2026-12-12T19:02:09Z
-elapsed : 6193 ms
-Benchmark times save to file @Ch10_04_ConvertRgbToGs_bm_ip-10-0-137-70_2026-12-12_19-02-09.csv
-
-----------------------------------------
-finished: 2026-12-12T19:02:09Z
-elapsed : 6497 ms
+finished: 2026-12-12T19:26:01Z
+elapsed : 8147 ms

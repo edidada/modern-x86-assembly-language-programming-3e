@@ -1,6 +1,6 @@
 ========================================
 example : Ch16_03
-started : 2026-12-12T19:09:16Z
+started : 2026-12-12T19:31:12Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter16/Ch16_03
@@ -11,26 +11,15 @@ log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x
 Loading source image #0: ../../Data/TestImageD0.png
 Loading source image #1: ../../Data/TestImageD1.png
 Number of pixels: 24000000
-Saving destination image #0: @Ch16_03_AbsImage0_ip-10-0-137-70.png
-Saving destination image #1: @Ch16_03_AbsImage1_ip-10-0-137-70.png
-Saving destination image #1: @Ch16_03_AbsImage1_ip-10-0-137-70.png
-Saving destination image #2: @Ch16_03_AbsImage2_ip-10-0-137-70.png
-Saving destination image #2: @Ch16_03_AbsImage2_ip-10-0-137-70.png
-Destination image compare test passed
-
-Running benchmark function AbsImage_bm() - please wait
+Saving destination image #0: @Ch16_03_AbsImage0_runnervm5g69j.png
+Saving destination image #1: @Ch16_03_AbsImage1_runnervm5g69j.png
+Saving destination image #2: @Ch16_03_AbsImage2_runnervm5g69j.png
 Destination image compare test passed
 
 Running benchmark function AbsImage_bm() - please wait
 
-Benchmark times saved to file @Ch16_03_AbsImage_bm_ip-10-0-137-70_2026-12-12_19-09-50.csv
+Benchmark times saved to file @Ch16_03_AbsImage_bm_runnervm5g69j_2026-12-12_19-31-56.csv
 
 ----------------------------------------
-finished: 2026-12-12T19:09:50Z
-elapsed : 35106 ms
-
-Benchmark times saved to file @Ch16_03_AbsImage_bm_ip-10-0-137-70_2026-12-12_19-09-50.csv
-
-----------------------------------------
-finished: 2026-12-12T19:09:50Z
-elapsed : 34046 ms
+finished: 2026-12-12T19:31:56Z
+elapsed : 43611 ms

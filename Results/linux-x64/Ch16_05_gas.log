@@ -1,0 +1,144 @@
+========================================
+example : Ch16_05_gas
+started : 2026-12-12T19:31:47Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter16/Ch16_05
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch16_05_gas.log
+========================================
+----- Results for Ch16_05 -----
+
+----- Test case #0 -----
+s1 before:     HDAFDKHGDKKFBJEFGIFJBBCHHFCBEGABDCDBEIAFIEIAGAHCGAHHIHJFD
+s1 after:      H-AF-KHG-KKFBJEFGIFJBBCHHFCBEGAB-C-BEIAFIEIAGAHCGAHHIHJF-
+num_replaced1: 6
+s2 before:     HDAFDKHGDKKFBJEFGIFJBBCHHFCBEGABDCDBEIAFIEIAGAHCGAHHIHJFD
+s2 after:      H-AF-KHG-KKFBJEFGIFJBBCHHFCBEGAB-C-BEIAFIEIAGAHCGAHHIHJF-
+num_replaced2: 6
+
+----- Test case #1 -----
+s1 before:     EDJGJEAJHHA
+s1 after:      E-JGJEAJHHA
+num_replaced1: 1
+s2 before:     EDJGJEAJHHA
+s2 after:      E-JGJEAJHHA
+num_replaced2: 1
+
+----- Test case #2 -----
+s1 before:     EHJIAKFJBKJABKIBJKBBCCKHHCDEEJBBC
+s1 after:      EHJIAKFJBKJABKIBJKBBCCKHHC-EEJBBC
+num_replaced1: 1
+s2 before:     EHJIAKFJBKJABKIBJKBBCCKHHCDEEJBBC
+s2 after:      EHJIAKFJBKJABKIBJKBBCCKHHC-EEJBBC
+num_replaced2: 1
+
+----- Test case #3 -----
+s1 before:     HCEJIHJBKDHGAADCBHDDEEKAHABCCAABHFCIGHHJBHJFCDBBAHAFAFDGIFDJJ
+s1 after:      HCEJIHJBK-HGAA-CBH--EEKAHABCCAABHFCIGHHJBHJFC-BBAHAFAF-GIF-JJ
+num_replaced1: 7
+s2 before:     HCEJIHJBKDHGAADCBHDDEEKAHABCCAABHFCIGHHJBHJFCDBBAHAFAFDGIFDJJ
+s2 after:      HCEJIHJBK-HGAA-CBH--EEKAHABCCAABHFCIGHHJBHJFC-BBAHAFAF-GIF-JJ
+num_replaced2: 7
+
+----- Test case #4 -----
+s1 before:     BDCEJAABDKADH
+s1 after:      B-CEJAAB-KA-H
+num_replaced1: 3
+s2 before:     BDCEJAABDKADH
+s2 after:      B-CEJAAB-KA-H
+num_replaced2: 3
+
+----- Test case #5 -----
+s1 before:     GFCB
+s1 after:      GFCB
+num_replaced1: 0
+s2 before:     GFCB
+s2 after:      GFCB
+num_replaced2: 0
+
+----- Test case #6 -----
+s1 before:     JHFHKCBEGGGFCHHCHEKJAIFBBJAHGKJBKABDKDEGFGEJECEEFJI
+s1 after:      JHFHKCBEGGGFCHHCHEKJAIFBBJAHGKJBKAB-K-EGFGEJECEEFJI
+num_replaced1: 2
+s2 before:     JHFHKCBEGGGFCHHCHEKJAIFBBJAHGKJBKABDKDEGFGEJECEEFJI
+s2 after:      JHFHKCBEGGGFCHHCHEKJAIFBBJAHGKJBKAB-K-EGFGEJECEEFJI
+num_replaced2: 2
+
+----- Test case #7 -----
+s1 before:     AHKJCCGABKEGBBEJEHKCIBAHADGBJDKGIEEKGBEAAIKIEDJFAECFDJEBFKFJDJKCJ
+s1 after:      AHKJCCGABKEGBBEJEHKCIBAHA-GBJ-KGIEEKGBEAAIKIE-JFAECF-JEBFKFJ-JKCJ
+num_replaced1: 5
+s2 before:     AHKJCCGABKEGBBEJEHKCIBAHADGBJDKGIEEKGBEAAIKIEDJFAECFDJEBFKFJDJKCJ
+s2 after:      AHKJCCGABKEGBBEJEHKCIBAHA-GBJ-KGIEEKGBEAAIKIE-JFAECF-JEBFKFJ-JKCJ
+num_replaced2: 5
+
+----- Test case #8 -----
+s1 before:     KHJHEDBGHAHDJKEGDBJFHHDKDKGFBFJJEKCFJJCHHK
+s1 after:      KHJHE-BGHAH-JKEG-BJFHH-K-KGFBFJJEKCFJJCHHK
+num_replaced1: 5
+s2 before:     KHJHEDBGHAHDJKEGDBJFHHDKDKGFBFJJEKCFJJCHHK
+s2 after:      KHJHE-BGHAH-JKEG-BJFHH-K-KGFBFJJEKCFJJCHHK
+num_replaced2: 5
+
+----- Test case #9 -----
+s1 before:     KKJFDBD
+s1 after:      KKJF-B-
+num_replaced1: 2
+s2 before:     KKJFDBD
+s2 after:      KKJF-B-
+num_replaced2: 2
+
+----- Test case #10 -----
+s1 before:     EEA
+s1 after:      EEA
+num_replaced1: 0
+s2 before:     EEA
+s2 after:      EEA
+num_replaced2: 0
+
+Running benchmark function ReplaceChar_bm() - please wait
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_000_003_runnervm5g69j_2026-12-12_19-31-47.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_004_007_runnervm5g69j_2026-12-12_19-31-50.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_008_011_runnervm5g69j_2026-12-12_19-31-55.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_012_015_runnervm5g69j_2026-12-12_19-32-00.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_016_019_runnervm5g69j_2026-12-12_19-32-06.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_020_023_runnervm5g69j_2026-12-12_19-32-13.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_024_027_runnervm5g69j_2026-12-12_19-32-21.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_028_031_runnervm5g69j_2026-12-12_19-32-30.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_032_035_runnervm5g69j_2026-12-12_19-32-40.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_036_039_runnervm5g69j_2026-12-12_19-32-51.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_040_043_runnervm5g69j_2026-12-12_19-33-03.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_044_047_runnervm5g69j_2026-12-12_19-33-16.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_048_051_runnervm5g69j_2026-12-12_19-33-30.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_052_055_runnervm5g69j_2026-12-12_19-33-44.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_056_059_runnervm5g69j_2026-12-12_19-34-00.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_060_063_runnervm5g69j_2026-12-12_19-34-17.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_064_067_runnervm5g69j_2026-12-12_19-34-34.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_068_071_runnervm5g69j_2026-12-12_19-34-52.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_072_075_runnervm5g69j_2026-12-12_19-35-12.csv
+
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_076_079_runnervm5g69j_2026-12-12_19-35-32.csv
+
+Benchmark function ReplaceChar_bm() is complete
+
+----------------------------------------
+finished: 2026-12-12T19:35:53Z
+elapsed : 245971 ms

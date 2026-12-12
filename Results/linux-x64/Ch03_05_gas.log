@@ -1,0 +1,53 @@
+========================================
+example : Ch03_05_gas
+started : 2026-12-12T19:25:53Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter03/Ch03_05
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch03_05_gas.log
+========================================
+----- Results for Ch03_05 -----
+
+----- Test case #0 -----
+n = 3
+sum1 = 36
+sum2 = 36
+
+----- Test case #1 -----
+n = 4
+sum1 = 100
+sum2 = 100
+
+----- Test case #2 -----
+n = 21
+sum1 = 53361
+sum2 = 53361
+
+----- Test case #3 -----
+n = 0
+sum1 = error: 'n' is out of range
+sum2 = error: 'n' is out of range
+
+----- Test case #4 -----
+n = 77935
+sum1 = 9223193340756366400
+sum2 = 9223193340756366400
+
+----- Test case #5 -----
+n = 77936
+sum1 = error: 'n' is out of range
+sum2 = error: 'n' is out of range
+
+----- Test case #6 -----
+n = 100
+sum1 = 25502500
+sum2 = 25502500
+
+----- Test case #7 -----
+n = -42
+sum1 = error: 'n' is out of range
+sum2 = error: 'n' is out of range
+
+----------------------------------------
+finished: 2026-12-12T19:25:53Z
+elapsed : 1 ms

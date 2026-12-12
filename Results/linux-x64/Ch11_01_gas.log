@@ -1,0 +1,21 @@
+========================================
+example : Ch11_01_gas
+started : 2026-12-12T19:26:17Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter11/Ch11_01
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch11_01_gas.log
+========================================
+
+----- Results for Ch11_01 -----
+slope m1:       -1.00874909
+intercept b1:  196.22610714
+slope m2:       -1.00874909
+intercept b2:  196.22610714
+
+Running benchmark function CalcLeastSquares_bm() - please wait
+Benchmark times save to file @Ch11_01_CalcLeastSquares_bm_runnervm5g69j_2026-12-12_19-26-29.csv
+
+----------------------------------------
+finished: 2026-12-12T19:26:29Z
+elapsed : 11664 ms
