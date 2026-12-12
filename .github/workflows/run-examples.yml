@@ -180,6 +180,20 @@ jobs:
             exit 1
           fi
 
+      - name: Keep only this platform's tree
+        # Results is checked out with both platform folders, so uploading
+        # "Results" would ship the other platform's stale copy inside this
+        # artifact; merging several such artifacts in the publish job then
+        # overwrites the fresh logs with stale ones.  Each artifact must carry
+        # exactly one platform.
+        if: always()
+        shell: bash
+        run: |
+          if [ -d Results ]; then
+            find Results -mindepth 1 -maxdepth 1 -type d ! -name '${{ matrix.label }}' -exec rm -rf {} +
+            ls -1 Results
+          fi
+
       - name: Upload logs
         if: always()
         uses: actions/upload-artifact@v4
