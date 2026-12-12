@@ -32,7 +32,7 @@ static void StackExample2(void)
 
 int main()
 {
-    ModX86AsmLog log("Ch03_01");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch03_01 ----\n";
 
     StackExample1();

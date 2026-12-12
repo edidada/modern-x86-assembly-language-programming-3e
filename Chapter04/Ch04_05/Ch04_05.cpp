@@ -9,7 +9,7 @@
 
 int main()
 {
-    ModX86AsmLog log("Ch04_05");
+    ModX86AsmLog log;
     // Allocate and initialize the test arrays
     constexpr int64_t n = 10000;
     std::unique_ptr<int32_t[]> x_array { new int32_t[n] };

@@ -9,7 +9,7 @@
 
 int main()
 {
-    ModX86AsmLog log("Ch05_05");
+    ModX86AsmLog log;
     constexpr size_t n = 6;
     float a[n] { 120.0f, 250.0f, 300.0f, -18.0f,  -81.0f, 42.0f };
     float b[n] { 130.0f, 240.0f, 300.0f,  32.0f, -100.0f,  0.0f };

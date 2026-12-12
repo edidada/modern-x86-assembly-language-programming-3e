@@ -108,7 +108,7 @@ static void CompareF64(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch14_02");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch14_02 -----\n";
 
     CompareF32();

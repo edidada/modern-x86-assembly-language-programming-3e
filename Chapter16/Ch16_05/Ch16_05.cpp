@@ -65,7 +65,7 @@ static void ReplaceChar(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch16_05");
+    ModX86AsmLog log;
     try
     {
         ReplaceChar();

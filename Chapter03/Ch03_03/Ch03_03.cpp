@@ -8,7 +8,7 @@
 
 int main()
 {
-    ModX86AsmLog log("Ch03_03");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch03_03 -----\n";
 
     // Initialize g_SumPrimes_a (defined in assembly langage file)

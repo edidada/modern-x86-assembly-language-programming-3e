@@ -95,7 +95,7 @@ static void PackedCompareF64()
 
 int main(void)
 {
-    ModX86AsmLog log("Ch09_02");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch09_02 -----\n";
 
     PackedCompareF32();

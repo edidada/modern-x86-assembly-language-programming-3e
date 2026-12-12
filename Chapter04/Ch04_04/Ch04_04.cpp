@@ -8,7 +8,7 @@
 
 int main()
 {
-    ModX86AsmLog log("Ch04_04");
+    ModX86AsmLog log;
     const char* test_string =
     {
         "azure, beige, black, blue, brown\n"

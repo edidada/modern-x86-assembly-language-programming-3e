@@ -34,7 +34,7 @@ static void CalcMinMaxU8()
 
 int main(void)
 {
-    ModX86AsmLog log("Ch08_05");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch08_05 -----\n";
 
     CalcMinMaxU8();

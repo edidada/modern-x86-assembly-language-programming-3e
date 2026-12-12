@@ -7,7 +7,7 @@
 
 int main(void)
 {
-    ModX86AsmLog log("Ch04_01");
+    ModX86AsmLog log;
     constexpr size_t n = 20;
     int32_t x[n];
 

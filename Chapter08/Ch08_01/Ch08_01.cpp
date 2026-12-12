@@ -61,7 +61,7 @@ static void SubI16(void)
 
 int main()
 {
-    ModX86AsmLog log("Ch08_01");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch08_01 -----\n";
 
     AddI16();

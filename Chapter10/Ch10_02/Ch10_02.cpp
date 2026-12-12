@@ -106,7 +106,7 @@ static void SignExtI16_I64(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch10_02");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch10_02 -----\n";
 
     ZeroExtU8_U16();

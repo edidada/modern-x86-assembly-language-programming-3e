@@ -38,7 +38,7 @@ static void CalcLeastSquares(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch11_01");
+    ModX86AsmLog log;
     try
     {
         CalcLeastSquares();

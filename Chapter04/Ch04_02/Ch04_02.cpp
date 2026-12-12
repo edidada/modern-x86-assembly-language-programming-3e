@@ -7,7 +7,7 @@
 
 int main()
 {
-    ModX86AsmLog log("Ch04_02");
+    ModX86AsmLog log;
     constexpr size_t n = 20;
     int64_t a[n], b[n], c1[n], c2[n];
 

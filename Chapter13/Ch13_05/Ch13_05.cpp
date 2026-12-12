@@ -34,7 +34,7 @@ static void BuildHistogram(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch13_05");
+    ModX86AsmLog log;
     try
     {
         BuildHistogram();

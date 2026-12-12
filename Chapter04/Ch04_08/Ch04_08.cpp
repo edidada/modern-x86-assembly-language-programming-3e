@@ -7,7 +7,7 @@
 
 int main()
 {
-    ModX86AsmLog log("Ch04_08");
+    ModX86AsmLog log;
     TestStruct ts;
 
     ts.Val8 = -100;

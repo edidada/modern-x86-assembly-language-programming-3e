@@ -59,7 +59,7 @@ static void ConvertRgbToGs(void)
 
 int main()
 {
-    ModX86AsmLog log("Ch10_04");
+    ModX86AsmLog log;
     try
     {
         ConvertRgbToGs();

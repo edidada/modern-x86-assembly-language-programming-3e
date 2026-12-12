@@ -44,7 +44,7 @@ static void MatrixMul4x4F64(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch11_05");
+    ModX86AsmLog log;
     try
     {
         MatrixMul4x4F64();

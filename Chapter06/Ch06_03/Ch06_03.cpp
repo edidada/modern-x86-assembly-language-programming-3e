@@ -9,7 +9,7 @@
 
 int main()
 {
-    ModX86AsmLog log("Ch06_03");
+    ModX86AsmLog log;
     constexpr int n = 7;
     constexpr double r[n] = { 1.0, 1.0, 2.0, 2.0, 3.0, 3.0, 4.25 };
     constexpr double h[n] = { 1.0, 2.0, 3.0, 4.0, 5.0, 10.0, 12.5 };

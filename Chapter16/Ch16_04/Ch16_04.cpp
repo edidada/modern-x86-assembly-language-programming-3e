@@ -37,7 +37,7 @@ void VecCrossProducts()
 
 int main(void)
 {
-    ModX86AsmLog log("Ch16_04");
+    ModX86AsmLog log;
     try
     {
         VecCrossProducts();

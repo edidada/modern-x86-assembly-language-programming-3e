@@ -8,7 +8,7 @@
 
 int main(void)
 {
-    ModX86AsmLog log("Ch02_03");
+    ModX86AsmLog log;
     int rc;
     unsigned int a, count, a_shl, a_shr;
 

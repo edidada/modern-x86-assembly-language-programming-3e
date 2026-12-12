@@ -78,7 +78,7 @@ static void PackedConvertF64(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch09_03");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch09_03 -----\n";
 
     PackedConvertF32();

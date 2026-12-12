@@ -53,7 +53,7 @@ static void ConvertCtoF(void)
 
 int main()
 {
-    ModX86AsmLog log("Ch05_01");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch05_01 -----\n";
 
     ConvertFtoC();

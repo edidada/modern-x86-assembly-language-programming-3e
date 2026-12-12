@@ -99,7 +99,7 @@ static void PackedMathF64(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch14_01");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch14_01 -----\n\n";
 
     PackedMathF32();

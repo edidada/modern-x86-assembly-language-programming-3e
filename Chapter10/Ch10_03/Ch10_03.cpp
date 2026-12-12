@@ -59,7 +59,7 @@ static void ClipPixels(void)
 
 int main(void)
 {
-    ModX86AsmLog log("Ch10_03");
+    ModX86AsmLog log;
     try
     {
         ClipPixels();

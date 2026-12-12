@@ -96,7 +96,7 @@ static void MulI32b(void)
 
 int main()
 {
-    ModX86AsmLog log("Ch08_02");
+    ModX86AsmLog log;
     std::cout << "----- Results for Ch08_02 -----\n";
 
     MulI16();
