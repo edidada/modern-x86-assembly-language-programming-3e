@@ -1,6 +1,6 @@
 ========================================
 example : Ch13_04
-started : 2026-12-12T19:06:11Z
+started : 2026-12-12T20:52:13Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter13/Ch13_04
@@ -20,27 +20,8 @@ m_PixelMean:          76.762479    | 76.762479
 m_PixelStDev:         43.578576    | 43.578576   
 
 Running benchmark function CalcImageStats_bm() - please wait
-
------ Results for Ch13_04 -----
-image_fn:             ../../Data/TestImageB.png
-num_pixels:           15360000    
-c_PixelMinVal:        40          
-c_PixelMaxVal:        230         
-
-m_NumPixelsInRange:   11562072     | 11562072    
-m_PixelSum:           887533305    | 887533305   
-m_PixelSumSquares:    90086695723  | 90086695723 
-m_PixelMean:          76.762479    | 76.762479   
-m_PixelStDev:         43.578576    | 43.578576   
-
-Running benchmark function CalcImageStats_bm() - please wait
-Benchmark times save to file @Ch13_04_CalcImageStats_bm_ip-10-0-137-70_2026-12-12_19-06-47.csv
+Benchmark times save to file @Ch13_04_CalcImageStats_bm_ip-10-0-134-179_2026-12-12_20-52-47.csv
 
 ----------------------------------------
-finished: 2026-12-12T19:06:47Z
-elapsed : 35959 ms
-Benchmark times save to file @Ch13_04_CalcImageStats_bm_ip-10-0-137-70_2026-12-12_19-06-48.csv
-
-----------------------------------------
-finished: 2026-12-12T19:06:48Z
-elapsed : 37514 ms
+finished: 2026-12-12T20:52:47Z
+elapsed : 33897 ms

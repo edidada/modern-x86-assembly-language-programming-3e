@@ -1,6 +1,6 @@
 ========================================
 example : Ch10_01
-started : 2026-12-12T19:25:53Z
+started : 2026-12-12T20:48:04Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter10/Ch10_01
@@ -43,5 +43,5 @@ MathI32_avx2() results:
  7     512       6      518      506     3072    32768        8      512
 
 ----------------------------------------
-finished: 2026-12-12T19:25:53Z
-elapsed : 0 ms
+finished: 2026-12-12T20:48:04Z
+elapsed : 1 ms

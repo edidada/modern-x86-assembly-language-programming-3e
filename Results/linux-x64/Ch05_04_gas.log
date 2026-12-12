@@ -1,6 +1,6 @@
 ========================================
 example : Ch05_04_gas
-started : 2026-12-12T19:25:53Z
+started : 2026-12-12T20:48:04Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter05/Ch05_04
@@ -28,5 +28,5 @@ UO=true   LT=false  LE=false  EQ=false  NE=false  GT=false  GE=false
 
 
 ----------------------------------------
-finished: 2026-12-12T19:25:53Z
+finished: 2026-12-12T20:48:04Z
 elapsed : 0 ms

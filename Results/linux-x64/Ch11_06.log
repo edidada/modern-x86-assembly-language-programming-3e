@@ -1,6 +1,6 @@
 ========================================
 example : Ch11_06
-started : 2026-12-12T19:28:46Z
+started : 2026-12-12T20:50:10Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter11/Ch11_06
@@ -39,8 +39,8 @@ vec_b1:    10929.0    20589.0    30249.0    39909.0
 vec_b2:    10929.0    20589.0    30249.0    39909.0
 
 Running benchmark function MatrixVecMulF32_bm() - please wait
-Benchmark times save to file @Ch11_06_MatrixVecMulF32_bm_runnervm5g69j_2026-12-12_19-29-41.csv
+Benchmark times save to file @Ch11_06_MatrixVecMulF32_bm_ip-10-0-134-179_2026-12-12_20-51-03.csv
 
 ----------------------------------------
-finished: 2026-12-12T19:29:41Z
-elapsed : 55422 ms
+finished: 2026-12-12T20:51:03Z
+elapsed : 53486 ms

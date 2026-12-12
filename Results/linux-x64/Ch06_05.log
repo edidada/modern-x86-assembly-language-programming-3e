@@ -1,6 +1,6 @@
 ========================================
 example : Ch06_05
-started : 2026-12-12T19:25:53Z
+started : 2026-12-12T20:48:04Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter06/Ch06_05
@@ -19,5 +19,5 @@ prod1: -7903744637040
 prod2: -7903744637040
 
 ----------------------------------------
-finished: 2026-12-12T19:25:53Z
+finished: 2026-12-12T20:48:04Z
 elapsed : 0 ms

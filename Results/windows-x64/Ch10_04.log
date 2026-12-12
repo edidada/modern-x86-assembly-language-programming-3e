@@ -1,6 +1,6 @@
 ========================================
 example : Ch10_04
-started : 2026-12-12T20:20:08Z
+started : 2026-12-12T20:45:38Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter10\Ch10_04
@@ -15,8 +15,8 @@ Saving grayscale image #1 - @Ch10_04_TestImageA_gs1_runnervm97w80.png
 Grayscale pixel buffer compare OK
 
 Running benchmark function ConvertRgbToGs_bm() - please wait
-Benchmark times save to file @Ch10_04_ConvertRgbToGs_bm_runnervm97w80_2026-12-12_20-20-19.csv
+Benchmark times save to file @Ch10_04_ConvertRgbToGs_bm_runnervm97w80_2026-12-12_20-45-49.csv
 
 ----------------------------------------
-finished: 2026-12-12T20:20:19Z
-elapsed : 11539 ms
+finished: 2026-12-12T20:45:49Z
+elapsed : 11688 ms

@@ -1,6 +1,6 @@
 ========================================
 example : Ch16_02
-started : 2026-12-12T20:22:04Z
+started : 2026-12-12T20:47:35Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter16\Ch16_02
@@ -27,5 +27,5 @@ AVX512_FP16:        0
 AVX512_BF16:        1 
 
 ----------------------------------------
-finished: 2026-12-12T20:22:04Z
+finished: 2026-12-12T20:47:35Z
 elapsed : 1 ms

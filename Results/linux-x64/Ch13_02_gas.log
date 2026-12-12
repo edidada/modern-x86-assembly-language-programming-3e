@@ -1,6 +1,6 @@
 ========================================
 example : Ch13_02_gas
-started : 2026-12-12T20:05:14Z
+started : 2026-12-12T20:52:13Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter13/Ch13_02
@@ -48,5 +48,5 @@ MaskOpI64c_avx512() results (x1 = 0, x2 = 42):
  7     -800     -800
 
 ----------------------------------------
-finished: 2026-12-12T20:05:14Z
+finished: 2026-12-12T20:52:13Z
 elapsed : 0 ms

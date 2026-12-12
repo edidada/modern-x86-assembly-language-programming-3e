@@ -1,6 +1,6 @@
 ========================================
 example : Ch11_04_gas
-started : 2026-12-12T19:28:08Z
+started : 2026-12-12T20:49:50Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter11/Ch11_04
@@ -92,8 +92,8 @@ Running benchmark function MatrixMul4x4F32_bm() - please wait
 .
 .
 
-Benchmark times save to file @Ch11_04_MatrixMul4x4F32_bm_runnervm5g69j_2026-12-12_19-28-37.csv
+Benchmark times save to file @Ch11_04_MatrixMul4x4F32_bm_ip-10-0-134-179_2026-12-12_20-50-10.csv
 
 ----------------------------------------
-finished: 2026-12-12T19:28:37Z
-elapsed : 29057 ms
+finished: 2026-12-12T20:50:10Z
+elapsed : 19739 ms

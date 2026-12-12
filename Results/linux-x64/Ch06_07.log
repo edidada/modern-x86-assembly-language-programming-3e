@@ -1,6 +1,6 @@
 ========================================
 example : Ch06_07
-started : 2026-12-12T19:25:53Z
+started : 2026-12-12T20:48:04Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter06/Ch06_07
@@ -33,5 +33,5 @@ ASM | bsa1:  2.3693 bsa2:  2.3566 bsa3:  2.3570 bsa_mean:  2.3610 (sq. m)
 
 
 ----------------------------------------
-finished: 2026-12-12T19:25:53Z
+finished: 2026-12-12T20:48:04Z
 elapsed : 0 ms

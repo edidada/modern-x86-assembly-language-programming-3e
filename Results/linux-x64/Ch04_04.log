@@ -1,6 +1,6 @@
 ========================================
 example : Ch04_04
-started : 2026-12-12T19:25:53Z
+started : 2026-12-12T20:48:04Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter04/Ch04_04
@@ -26,5 +26,5 @@ Search char: w | Character counts: n1 = 3, n2 = 3
 Search char: X | Character counts: n1 = 0, n2 = 0
 
 ----------------------------------------
-finished: 2026-12-12T19:25:53Z
+finished: 2026-12-12T20:48:04Z
 elapsed : 0 ms

@@ -1,6 +1,6 @@
 ========================================
 example : Ch03_03_gas
-started : 2026-12-12T19:25:53Z
+started : 2026-12-12T20:48:03Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter03/Ch03_03
@@ -38,5 +38,5 @@ i  =   25, rc =    0, v1 =    -1, v2 =    -1, v3 =    -1, v4 =    -1
 g_SumPrimes_a = 1060
 
 ----------------------------------------
-finished: 2026-12-12T19:25:53Z
+finished: 2026-12-12T20:48:03Z
 elapsed : 0 ms

@@ -1,6 +1,6 @@
 ========================================
 example : Ch12_03
-started : 2026-12-12T20:21:41Z
+started : 2026-12-12T20:47:15Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter12\Ch12_03
@@ -12,8 +12,8 @@ Executing Convolve1D_F32()
 Calculated results saved to file @Ch12_03_Convolve1D_F32_Output_runnervm97w80.csv
 
 Running benchmark function Convolve1D_F32_bm() - please wait
-Benchmark times saved to file @Ch12_03_Convolve1D_F32_bm_runnervm97w80_2026-12-12_20-21-50.csv
+Benchmark times saved to file @Ch12_03_Convolve1D_F32_bm_runnervm97w80_2026-12-12_20-47-23.csv
 
 ----------------------------------------
-finished: 2026-12-12T20:21:50Z
-elapsed : 8869 ms
+finished: 2026-12-12T20:47:23Z
+elapsed : 8383 ms

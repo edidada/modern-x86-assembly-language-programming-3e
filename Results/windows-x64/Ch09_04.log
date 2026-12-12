@@ -1,6 +1,6 @@
 ========================================
 example : Ch09_04
-started : 2026-12-12T20:20:08Z
+started : 2026-12-12T20:45:38Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter09\Ch09_04
@@ -12,5 +12,5 @@ mean1:    49.602157  st_dev1:  27.758245
 mean2:    49.602157  st_dev2:  27.758245
 
 ----------------------------------------
-finished: 2026-12-12T20:20:08Z
-elapsed : 1 ms
+finished: 2026-12-12T20:45:38Z
+elapsed : 0 ms

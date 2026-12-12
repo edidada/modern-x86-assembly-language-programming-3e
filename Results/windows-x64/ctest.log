@@ -5,11 +5,11 @@ Test project D:/a/modern-x86-assembly-language-programming-3e/modern-x86-assembl
       Start  4: Ch02_04
  1/71 Test  #1: Ch02_01 ..........................   Passed    0.02 sec
       Start  5: Ch02_05
- 2/71 Test  #2: Ch02_02 ..........................   Passed    0.02 sec
-      Start  6: Ch03_01
+ 2/71 Test  #4: Ch02_04 ..........................   Passed    0.02 sec
  3/71 Test  #3: Ch02_03 ..........................   Passed    0.02 sec
- 4/71 Test  #4: Ch02_04 ..........................   Passed    0.01 sec
+      Start  6: Ch03_01
       Start  7: Ch03_02
+ 4/71 Test  #2: Ch02_02 ..........................   Passed    0.03 sec
       Start  8: Ch03_03
  5/71 Test  #5: Ch02_05 ..........................   Passed    0.01 sec
       Start  9: Ch03_04
@@ -57,9 +57,9 @@ Test project D:/a/modern-x86-assembly-language-programming-3e/modern-x86-assembl
       Start 30: Ch06_05
 27/71 Test #27: Ch06_02 ..........................   Passed    0.01 sec
       Start 31: Ch06_06
-28/71 Test #28: Ch06_03 ..........................   Passed    0.02 sec
+28/71 Test #28: Ch06_03 ..........................   Passed    0.01 sec
       Start 32: Ch06_07
-29/71 Test #29: Ch06_04 ..........................   Passed    0.02 sec
+29/71 Test #29: Ch06_04 ..........................   Passed    0.01 sec
       Start 33: Ch07_01
 30/71 Test #30: Ch06_05 ..........................   Passed    0.01 sec
       Start 34: Ch08_01
@@ -77,74 +77,74 @@ Test project D:/a/modern-x86-assembly-language-programming-3e/modern-x86-assembl
       Start 40: Ch09_01
 37/71 Test #37: Ch08_04 ..........................   Passed    0.01 sec
       Start 41: Ch09_02
-38/71 Test #40: Ch09_01 ..........................   Passed    0.01 sec
-39/71 Test #39: Ch08_06 ..........................   Passed    0.02 sec
+38/71 Test #39: Ch08_06 ..........................   Passed    0.01 sec
       Start 42: Ch09_03
+39/71 Test #40: Ch09_01 ..........................   Passed    0.01 sec
       Start 43: Ch09_04
-40/71 Test #41: Ch09_02 ..........................   Passed    0.02 sec
+40/71 Test #41: Ch09_02 ..........................   Passed    0.01 sec
       Start 44: Ch09_05
-41/71 Test #42: Ch09_03 ..........................   Passed    0.02 sec
+41/71 Test #42: Ch09_03 ..........................   Passed    0.01 sec
       Start 45: Ch09_06
-42/71 Test #43: Ch09_04 ..........................   Passed    0.02 sec
+42/71 Test #43: Ch09_04 ..........................   Passed    0.01 sec
       Start 46: Ch10_01
-43/71 Test #44: Ch09_05 ..........................   Passed    0.02 sec
+43/71 Test #44: Ch09_05 ..........................   Passed    0.01 sec
       Start 47: Ch10_02
-44/71 Test #46: Ch10_01 ..........................   Passed    0.01 sec
-45/71 Test #45: Ch09_06 ..........................   Passed    0.02 sec
+44/71 Test #45: Ch09_06 ..........................   Passed    0.01 sec
       Start 48: Ch10_03
+45/71 Test #46: Ch10_01 ..........................   Passed    0.01 sec
       Start 49: Ch10_04
-46/71 Test #47: Ch10_02 ..........................   Passed    0.02 sec
+46/71 Test #47: Ch10_02 ..........................   Passed    0.01 sec
       Start 50: Ch10_05
 47/71 Test #38: Ch08_05 ..........................   Passed    0.07 sec
       Start 51: Ch10_06
-48/71 Test #50: Ch10_05 ..........................   Passed    7.28 sec
+48/71 Test #50: Ch10_05 ..........................   Passed    7.08 sec
       Start 52: Ch11_01
-49/71 Test #49: Ch10_04 ..........................   Passed   11.56 sec
+49/71 Test #49: Ch10_04 ..........................   Passed   11.70 sec
       Start 53: Ch11_02
-50/71 Test #52: Ch11_01 ..........................   Passed    5.50 sec
+50/71 Test #52: Ch11_01 ..........................   Passed    5.62 sec
       Start 54: Ch11_03
-51/71 Test #48: Ch10_03 ..........................   Passed   14.95 sec
+51/71 Test #48: Ch10_03 ..........................   Passed   14.80 sec
       Start 55: Ch11_04
-52/71 Test #51: Ch10_06 ..........................   Passed   27.54 sec
+52/71 Test #51: Ch10_06 ..........................   Passed   27.79 sec
       Start 56: Ch11_05
-53/71 Test #55: Ch11_04 ..........................   Passed   39.90 sec
+53/71 Test #55: Ch11_04 ..........................   Passed   42.03 sec
       Start 57: Ch11_06
-54/71 Test #56: Ch11_05 ..........................   Passed   42.02 sec
+54/71 Test #56: Ch11_05 ..........................   Passed   44.07 sec
       Start 58: Ch11_07
-55/71 Test #53: Ch11_02 ..........................   Passed   63.45 sec
+55/71 Test #53: Ch11_02 ..........................   Passed   66.79 sec
       Start 59: Ch11_08
-56/71 Test #54: Ch11_03 ..........................   Passed   73.41 sec
+56/71 Test #54: Ch11_03 ..........................   Passed   76.57 sec
       Start 60: Ch12_01
-57/71 Test #57: Ch11_06 ..........................   Passed   36.57 sec
+57/71 Test #57: Ch11_06 ..........................   Passed   36.65 sec
       Start 61: Ch12_02
-58/71 Test #59: Ch11_08 ..........................   Passed   18.49 sec
+58/71 Test #59: Ch11_08 ..........................   Passed   18.61 sec
       Start 62: Ch12_03
-59/71 Test #62: Ch12_03 ..........................   Passed    8.89 sec
+59/71 Test #62: Ch12_03 ..........................   Passed    8.40 sec
       Start 63: Ch12_04
-60/71 Test #58: Ch11_07 ..........................   Passed   40.94 sec
+60/71 Test #58: Ch11_07 ..........................   Passed   40.49 sec
       Start 64: Ch12_05
-61/71 Test #63: Ch12_04 ..........................   Passed   10.11 sec
+61/71 Test #63: Ch12_04 ..........................   Passed    9.59 sec
       Start 65: Ch12_06
-62/71 Test #64: Ch12_05 ..........................   Passed    5.42 sec
+62/71 Test #64: Ch12_05 ..........................   Passed    5.41 sec
       Start 83: Ch16_01
 63/71 Test #83: Ch16_01 ..........................   Passed    0.02 sec
       Start 84: Ch16_02
-64/71 Test #84: Ch16_02 ..........................   Passed    0.02 sec
+64/71 Test #84: Ch16_02 ..........................   Passed    0.03 sec
       Start 85: Ch16_03
-65/71 Test #60: Ch12_01 ..........................   Passed   31.94 sec
+65/71 Test #65: Ch12_06 ..........................   Passed    5.69 sec
       Start 86: Ch16_04
-66/71 Test #65: Ch12_06 ..........................   Passed    5.67 sec
+66/71 Test #60: Ch12_01 ..........................   Passed   32.54 sec
       Start 87: Ch16_05
-67/71 Test #61: Ch12_02 ..........................   Passed   31.31 sec
+67/71 Test #61: Ch12_02 ..........................   Passed   31.34 sec
       Start 88: Ch17_01
-68/71 Test #88: Ch17_01 ..........................   Passed    0.01 sec
-69/71 Test #86: Ch16_04 ..........................   Passed   13.83 sec
-70/71 Test #85: Ch16_03 ..........................   Passed   28.71 sec
-71/71 Test #87: Ch16_05 ..........................   Passed  290.86 sec
+68/71 Test #88: Ch17_01 ..........................   Passed    0.02 sec
+69/71 Test #86: Ch16_04 ..........................   Passed   13.26 sec
+70/71 Test #85: Ch16_03 ..........................   Passed   28.40 sec
+71/71 Test #87: Ch16_05 ..........................   Passed  296.47 sec
 
 100% tests passed out of 71
 
 Label Time Summary:
-avx2    = 809.16 sec*proc (71 tests)
+avx2    = 824.03 sec*proc (71 tests)
 
-Total Test time (real) = 409.29 sec
+Total Test time (real) = 418.51 sec

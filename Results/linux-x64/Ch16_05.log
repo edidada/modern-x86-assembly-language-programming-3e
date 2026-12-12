@@ -1,6 +1,6 @@
 ========================================
 example : Ch16_05
-started : 2026-12-12T19:31:45Z
+started : 2026-12-12T20:55:54Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter16/Ch16_05
@@ -97,48 +97,48 @@ s2 after:      EEA
 num_replaced2: 0
 
 Running benchmark function ReplaceChar_bm() - please wait
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_000_003_runnervm5g69j_2026-12-12_19-31-45.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_000_003_ip-10-0-134-179_2026-12-12_20-55-54.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_004_007_runnervm5g69j_2026-12-12_19-31-48.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_004_007_ip-10-0-134-179_2026-12-12_20-55-56.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_008_011_runnervm5g69j_2026-12-12_19-31-53.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_008_011_ip-10-0-134-179_2026-12-12_20-56-00.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_012_015_runnervm5g69j_2026-12-12_19-31-59.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_012_015_ip-10-0-134-179_2026-12-12_20-56-05.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_016_019_runnervm5g69j_2026-12-12_19-32-05.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_016_019_ip-10-0-134-179_2026-12-12_20-56-10.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_020_023_runnervm5g69j_2026-12-12_19-32-12.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_020_023_ip-10-0-134-179_2026-12-12_20-56-16.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_024_027_runnervm5g69j_2026-12-12_19-32-20.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_024_027_ip-10-0-134-179_2026-12-12_20-56-23.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_028_031_runnervm5g69j_2026-12-12_19-32-29.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_028_031_ip-10-0-134-179_2026-12-12_20-56-31.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_032_035_runnervm5g69j_2026-12-12_19-32-39.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_032_035_ip-10-0-134-179_2026-12-12_20-56-40.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_036_039_runnervm5g69j_2026-12-12_19-32-50.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_036_039_ip-10-0-134-179_2026-12-12_20-56-49.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_040_043_runnervm5g69j_2026-12-12_19-33-02.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_040_043_ip-10-0-134-179_2026-12-12_20-56-59.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_044_047_runnervm5g69j_2026-12-12_19-33-15.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_044_047_ip-10-0-134-179_2026-12-12_20-57-10.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_048_051_runnervm5g69j_2026-12-12_19-33-29.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_048_051_ip-10-0-134-179_2026-12-12_20-57-21.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_052_055_runnervm5g69j_2026-12-12_19-33-44.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_052_055_ip-10-0-134-179_2026-12-12_20-57-33.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_056_059_runnervm5g69j_2026-12-12_19-33-59.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_056_059_ip-10-0-134-179_2026-12-12_20-57-47.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_060_063_runnervm5g69j_2026-12-12_19-34-16.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_060_063_ip-10-0-134-179_2026-12-12_20-58-01.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_064_067_runnervm5g69j_2026-12-12_19-34-34.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_064_067_ip-10-0-134-179_2026-12-12_20-58-15.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_068_071_runnervm5g69j_2026-12-12_19-34-52.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_068_071_ip-10-0-134-179_2026-12-12_20-58-30.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_072_075_runnervm5g69j_2026-12-12_19-35-12.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_072_075_ip-10-0-134-179_2026-12-12_20-58-47.csv
 
-Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_076_079_runnervm5g69j_2026-12-12_19-35-32.csv
+Benchmark times saved to file @Ch16_05_ReplaceChar_bm_050000_076_079_ip-10-0-134-179_2026-12-12_20-59-04.csv
 
 Benchmark function ReplaceChar_bm() is complete
 
 ----------------------------------------
-finished: 2026-12-12T19:35:53Z
-elapsed : 248333 ms
+finished: 2026-12-12T20:59:21Z
+elapsed : 207453 ms

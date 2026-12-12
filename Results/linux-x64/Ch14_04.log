@@ -1,6 +1,6 @@
 ========================================
 example : Ch14_04
-started : 2026-12-12T19:06:37Z
+started : 2026-12-12T20:52:38Z
 platform: linux-x64
 backend : spdlog 1.14.1
 cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter14/Ch14_04
@@ -94,53 +94,9 @@ Running benchmark function CalcCovMatF64_bm() - please wait
 .
 .
 .
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
-.
 
-Benchmark times save to file @Ch14_04_CalcCovMatF64_bm_ip-10-0-137-70_2026-12-12_19-07-06.csv
+Benchmark times save to file @Ch14_04_CalcCovMatF64_bm_ip-10-0-134-179_2026-12-12_20-53-04.csv
 
 ----------------------------------------
-finished: 2026-12-12T19:07:06Z
-elapsed : 30609 ms
-.
-
-Benchmark times save to file @Ch14_04_CalcCovMatF64_bm_ip-10-0-137-70_2026-12-12_19-07-07.csv
-
-----------------------------------------
-finished: 2026-12-12T19:07:07Z
-elapsed : 30301 ms
+finished: 2026-12-12T20:53:04Z
+elapsed : 25876 ms

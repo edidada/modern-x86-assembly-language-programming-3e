@@ -1,6 +1,6 @@
 ========================================
 example : Ch16_03
-started : 2026-12-12T20:22:04Z
+started : 2026-12-12T20:47:35Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter16\Ch16_03
@@ -18,8 +18,8 @@ Destination image compare test passed
 
 Running benchmark function AbsImage_bm() - please wait
 
-Benchmark times saved to file @Ch16_03_AbsImage_bm_runnervm97w80_2026-12-12_20-22-32.csv
+Benchmark times saved to file @Ch16_03_AbsImage_bm_runnervm97w80_2026-12-12_20-48-04.csv
 
 ----------------------------------------
-finished: 2026-12-12T20:22:32Z
-elapsed : 28684 ms
+finished: 2026-12-12T20:48:04Z
+elapsed : 28376 ms
