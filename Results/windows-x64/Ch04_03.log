@@ -1,6 +1,6 @@
 ========================================
 example : Ch04_03
-started : 2026-12-12T18:59:52Z
+started : 2026-12-12T20:01:07Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter04\Ch04_03
@@ -27,5 +27,5 @@ x[ 1][ 5] =     12   y1[ 5][ 1] =    144   y2[ 5][ 1] =    144
 x[ 2][ 5] =     18   y1[ 5][ 2] =    324   y2[ 5][ 2] =    324
 
 ----------------------------------------
-finished: 2026-12-12T18:59:52Z
+finished: 2026-12-12T20:01:07Z
 elapsed : 1 ms

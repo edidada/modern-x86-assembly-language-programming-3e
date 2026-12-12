@@ -1,6 +1,6 @@
 ========================================
 example : Ch10_06
-started : 2026-12-12T18:59:52Z
+started : 2026-12-12T20:01:07Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter10\Ch10_06
@@ -37,8 +37,8 @@ Running benchmark function BuildHistogram_bm() - please wait
 .
 .
 
-Benchmark times save to file @Ch10_06_BuildHistogram_bm_runnervm97w80_2026-12-12_19-00-22.csv
+Benchmark times save to file @Ch10_06_BuildHistogram_bm_runnervm97w80_2026-12-12_20-01-39.csv
 
 ----------------------------------------
-finished: 2026-12-12T19:00:22Z
-elapsed : 30341 ms
+finished: 2026-12-12T20:01:39Z
+elapsed : 31759 ms

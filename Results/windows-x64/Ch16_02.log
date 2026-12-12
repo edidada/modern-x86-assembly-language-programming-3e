@@ -1,6 +1,6 @@
 ========================================
 example : Ch16_02
-started : 2026-12-12T19:02:00Z
+started : 2026-12-12T20:03:49Z
 platform: windows-x64
 backend : spdlog 1.14.1
 cwd     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-language-programming-3e\Chapter16\Ch16_02
@@ -8,8 +8,8 @@ log     : D:\a\modern-x86-assembly-language-programming-3e\modern-x86-assembly-l
 ========================================
 ----- Results for Ch16_02 -----
 
-Processor vendor: AuthenticAMD
-Processor brand:  AMD EPYC 9V45 96-Core Processor                
+Processor vendor: GenuineIntel
+Processor brand:  Intel(R) Xeon(R) 6973P-C
 
 CPUID Feature Flags
 -----------------------
@@ -23,9 +23,9 @@ AVX512DQ:           1
 AVX512BW:           1 
 AVX512_VBMI:        1 
 AVX512_VBMI2:       1 
-AVX512_FP16:        0 
+AVX512_FP16:        1 
 AVX512_BF16:        1 
 
 ----------------------------------------
-finished: 2026-12-12T19:02:00Z
+finished: 2026-12-12T20:03:49Z
 elapsed : 1 ms

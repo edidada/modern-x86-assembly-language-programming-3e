@@ -1,0 +1,60 @@
+========================================
+example : Ch14_05_gas
+started : 2026-12-12T20:05:51Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter14/Ch14_05
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch14_05_gas.log
+========================================
+----- Results for Ch14_05 -----
+Matrix compare passed
+Matrix multiplication results saved to file @Ch14_05_MatrixMulF32_runnervm5g69j.txt
+
+Running benchmark function MatrixMulF32_bm() - please wait
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+
+Matrix compare passed
+Benchmark times save to file @Ch14_05_MatrixMulF32_bm_runnervm5g69j_2026-12-12_20-06-47.csv
+
+----------------------------------------
+finished: 2026-12-12T20:06:47Z
+elapsed : 56206 ms

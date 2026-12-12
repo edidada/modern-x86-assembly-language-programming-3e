@@ -1,0 +1,18 @@
+========================================
+example : Ch13_05_gas
+started : 2026-12-12T20:05:15Z
+platform: linux-x64
+backend : spdlog 1.14.1
+cwd     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Chapter13/Ch13_05
+log     : /home/runner/work/modern-x86-assembly-language-programming-3e/modern-x86-assembly-language-programming-3e/Results/linux-x64/Ch13_05_gas.log
+========================================
+----- Results for Ch13_05 -----
+Histograms are identical
+Histograms saved to file @Ch13_05_Histograms_runnervm5g69j.txt
+
+Running benchmark function BuildHistogram_bm() - please wait
+Benchmark times save to file @Ch13_05_BuildHistogram_bm_runnervm5g69j_2026-12-12_20-05-38.csv
+
+----------------------------------------
+finished: 2026-12-12T20:05:38Z
+elapsed : 22628 ms
